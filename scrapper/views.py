@@ -1,5 +1,6 @@
 from django.http import JsonResponse, FileResponse
 from django.shortcuts import render, redirect, get_object_or_404
+from django.contrib.auth.decorators import login_required
 from django.conf import settings
 import time
 import threading
@@ -11,7 +12,7 @@ from .scrape import run_auctions
 from django.views.decorators.http import require_POST
 
 from django.views.generic import ListView
-from .models import MiamiAuction, County, State
+from .models import MiamiAuction, County, State, AuctionNote, ActivityLog
 from django.contrib import messages
 from django.views.generic import UpdateView
 from django.urls import reverse_lazy
@@ -393,13 +394,19 @@ def download_miami_csv(request):
 
 
 @require_POST
+@login_required
 def assign_miami_auction(request):
+    if request.method != "POST":
+        return JsonResponse({"error": "POST only"}, status=405)
+
     auction_id = request.POST.get("auction_id")
     user_id = request.POST.get("user_id")
 
     auction = MiamiAuction.objects.filter(id=auction_id).first()
     if not auction:
         return JsonResponse({"error": "Auction not found"}, status=404)
+
+    previous = auction.assigned_to.username if auction.assigned_to else None
 
     if user_id:
         user = User.objects.filter(id=user_id).first()
@@ -409,9 +416,56 @@ def assign_miami_auction(request):
 
     auction.save()
 
+    # record audit
+    ActivityLog.objects.create(
+        auction=auction,
+        actor=request.user,
+        action="assign",
+        diff={"previous_assigned_to": previous, "new_assigned_to": auction.assigned_to.username if auction.assigned_to else None},
+    )
+
     return JsonResponse({
         "success": True,
         "assigned_to": auction.assigned_to.username if auction.assigned_to else ""
+    })
+
+
+@login_required
+def add_auction_note(request):
+    if request.method != "POST":
+        return JsonResponse({"error": "POST only"}, status=405)
+
+    auction_id = request.POST.get("auction_id")
+    body = request.POST.get("body", "").strip()
+
+    auction = MiamiAuction.objects.filter(id=auction_id).first()
+    if not auction:
+        return JsonResponse({"error": "Auction not found"}, status=404)
+
+    if not body:
+        return JsonResponse({"error": "Note body required"}, status=400)
+
+    note = AuctionNote.objects.create(
+        auction=auction,
+        author=request.user,
+        body=body
+    )
+
+    ActivityLog.objects.create(
+        auction=auction,
+        actor=request.user,
+        action="note:create",
+        diff={"note_id": note.id}
+    )
+
+    return JsonResponse({"success": True, "note_id": note.id})
+@login_required
+def miami_auction_detail(request, pk):
+    auction = get_object_or_404(MiamiAuction, pk=pk)
+    users = User.objects.filter(is_active=True).order_by("username")
+    return render(request, "miami_auction/auction_detail.html", {
+        "auction": auction,
+        "users": users,
     })
 def start_miami_scraper(request):
     pass

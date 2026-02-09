@@ -1,0 +1,291 @@
+{% extends "base.html" %}
+
+{% block title %}County Management{% endblock %}
+
+{% block content %}
+
+<div class="container py-3">
+
+    <!-- Header -->
+    <div class="mb-4">
+        <h3 class="fw-bold">County Management</h3>
+        <p class="text-muted mb-0">Manage state-wise counties</p>
+    </div>
+
+    <!-- Messages -->
+    {% if messages %}
+        {% for message in messages %}
+            <div class="alert alert-{{ message.tags|default:'success' }} alert-dismissible fade show">
+                {{ message }}
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        {% endfor %}
+    {% endif %}
+
+    <!-- ================= FORM ================= -->
+    <div class="card shadow-sm mb-4">
+
+        <div class="card-header">
+            <strong>
+                {% if edit_county %}
+                    Edit County
+                {% else %}
+                    Add County
+                {% endif %}
+            </strong>
+        </div>
+
+        <div class="card-body">
+
+            <form method="post">
+                {% csrf_token %}
+
+                {% if edit_county %}
+                    <input type="hidden" name="county_id" value="{{ edit_county.id }}">
+                {% endif %}
+
+                <div class="row g-3">
+
+                    <!-- STATE -->
+                    <div class="col-md-4">
+                        <label class="form-label">State</label>
+
+                        <select name="state"
+                                id="stateSelect"
+                                class="form-select"
+                                required>
+
+                            <option value="">-- Select State --</option>
+
+                            {% for state in states %}
+                                <option value="{{ state.id }}"
+                                {% if edit_county and edit_county.state.id == state.id %}
+                                    selected
+                                {% endif %}
+                                >
+                                    {{ state.name }} ({{ state.code }})
+                                </option>
+                            {% endfor %}
+
+                        </select>
+                    </div>
+
+                    <!-- COUNTY -->
+                    <div class="col-md-4">
+                        <label class="form-label">County</label>
+
+                        <select name="county"
+                                id="countySelect"
+                                class="form-select">
+
+                            <option value="">-- Select County --</option>
+
+                            {% if edit_county %}
+                                <option value="{{ edit_county.id }}" selected>
+                                    {{ edit_county.name }}
+                                </option>
+                            {% endif %}
+
+                        </select>
+                    </div>
+
+                    <!-- BASE URL -->
+                    <div class="col-md-4">
+                        <label class="form-label">Base URL</label>
+
+                        <input type="url"
+                               name="base_url"
+                               class="form-control"
+                               value="{{ edit_county.base_url|default:'' }}">
+                    </div>
+
+                    <!-- ACTIVE CHECKBOX -->
+                    <div class="col-12">
+                        <div class="form-check mt-2">
+
+                            <input class="form-check-input"
+                                   type="checkbox"
+                                   name="is_active"
+
+                            {% if edit_county %}
+                                {% if edit_county.is_active %}checked{% endif %}
+                            {% else %}
+                                checked
+                            {% endif %}>
+
+                            <label class="form-check-label">
+                                Active
+                            </label>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- BUTTONS -->
+                <div class="mt-4">
+
+                    <button type="submit" class="btn btn-primary">
+                        {% if edit_county %}Update{% else %}Save{% endif %}
+                    </button>
+
+                    {% if edit_county %}
+                        <a href="{% url 'county_manage' %}"
+                           class="btn btn-secondary ms-2">
+                            Cancel
+                        </a>
+                    {% endif %}
+
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+    <!-- ================= COUNTY TABLE ================= -->
+    <div class="card shadow-sm">
+
+        <div class="card-header">
+            <strong>County List</strong>
+        </div>
+
+        <div class="table-responsive">
+
+            <table class="table table-striped table-hover mb-0">
+
+                <thead class="table-light">
+                    <tr>
+                        <th>State</th>
+                        <th>County</th>
+                        <th>Base URL</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    {% for county in counties %}
+                        <tr data-state="{{ county.state.id }}"
+                            data-county="{{ county.id }}">
+
+                            <td>{{ county.state.code }}</td>
+
+                            <td>{{ county.name }}</td>
+
+                            <td>
+                                {% if county.base_url %}
+                                    <a href="{{ county.base_url }}"
+                                       target="_blank">
+                                       {{ county.base_url|truncatechars:40 }}
+                                    </a>
+                                {% else %}
+                                    <span class="text-muted">—</span>
+                                {% endif %}
+                            </td>
+
+                            <td>
+                                {% if county.is_active %}
+                                    <span class="badge bg-success">Active</span>
+                                {% else %}
+                                    <span class="badge bg-danger">Inactive</span>
+                                {% endif %}
+                            </td>
+
+                            <td>
+                                <a href="{% url 'county_manage' %}?edit={{ county.id }}"
+                                   class="btn btn-sm btn-outline-primary">
+                                   Edit
+                                </a>
+                            </td>
+
+                        </tr>
+
+                    {% empty %}
+                        <tr>
+                            <td colspan="5"
+                                class="text-center text-muted">
+                                No counties found
+                            </td>
+                        </tr>
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
+
+
+{% block extra_js %}
+
+<script>
+
+document.addEventListener('DOMContentLoaded', function () {
+
+    const stateSelect = document.getElementById('stateSelect');
+    const countySelect = document.getElementById('countySelect');
+    const rows = document.querySelectorAll('tbody tr');
+
+    function filterTable() {
+
+        const stateVal = stateSelect.value;
+        const countyVal = countySelect.value;
+
+        rows.forEach(row => {
+
+            const rowState = row.dataset.state;
+            const rowCounty = row.dataset.county;
+
+            let visible = true;
+
+            if (stateVal && rowState !== stateVal) visible = false;
+            if (countyVal && rowCounty !== countyVal) visible = false;
+
+            row.style.display = visible ? '' : 'none';
+
+        });
+    }
+
+    stateSelect.addEventListener('change', function () {
+
+        const stateId = this.value;
+
+        countySelect.innerHTML =
+            '<option value="">-- Select County --</option>';
+
+        filterTable();
+
+        if (!stateId) return;
+
+        fetch(`/ajax/counties/?state_id=${stateId}`)
+            .then(res => res.json())
+            .then(data => {
+
+                data.forEach(c => {
+
+                    const opt = document.createElement('option');
+                    opt.value = c.id;
+                    opt.textContent = c.name;
+
+                    countySelect.appendChild(opt);
+
+                });
+
+            });
+
+    });
+
+    countySelect.addEventListener('change', filterTable);
+
+});
+
+</script>
+
+{% endblock %}

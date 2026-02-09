@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}Delete Auction{% endblock %}
+
+{% block content %}
+<h2 class="text-danger">Confirm Delete</h2>
+
+<div class="alert alert-warning">
+    <strong>Warning:</strong> This action cannot be undone.
+</div>
+
+<p>
+    Are you sure you want to delete the following auction?
+</p>
+
+<ul class="list-group mb-3">
+    <li class="list-group-item">
+        <strong>Auction ID:</strong> {{ object.auction_id }}
+    </li>
+    <li class="list-group-item">
+        <strong>Auction Date:</strong> {{ object.auction_date }}
+    </li>
+    <li class="list-group-item">
+        <strong>Property:</strong> {{ object.property_address }}
+    </li>
+</ul>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">
+        Yes, Delete
+    </button>
+    <a href="{% url 'miami_auction_list' %}"
+       class="btn btn-secondary">
+        Cancel
+    </a>
+</form>
+{% endblock %}

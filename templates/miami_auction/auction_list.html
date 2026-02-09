@@ -1,0 +1,240 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container-fluid">
+
+    <h2 class="mb-4">Miami Auctions</h2>
+
+    <!-- ================= FILTER FORM ================= -->
+    <form method="get" class="row g-3 mb-4">
+        <input type="hidden" name="page" value="1">
+
+        <!-- PROSPECT TYPE -->
+        <div class="col-md-2">
+            <label class="form-label">Prospect Type</label>
+            <select name="prospect_type" class="form-select">
+                <option value="">All</option>
+                <option value="TD" {% if selected_prospect == "TD" %}selected{% endif %}>TD</option>
+                <option value="TL" {% if selected_prospect == "TL" %}selected{% endif %}>TL</option>
+                <option value="SS" {% if selected_prospect == "SS" %}selected{% endif %}>SS</option>
+                <option value="MF" {% if selected_prospect == "MF" %}selected{% endif %}>MF</option>
+            </select>
+        </div>
+
+        <!-- STATE -->
+        <div class="col-md-2">
+            <label class="form-label">State</label>
+            <select name="state" class="form-select">
+                <option value="">All</option>
+                {% for s in state_list %}
+                    <option value="{{ s }}"
+                        {% if s == selected_state %}selected{% endif %}>
+                        {{ s }}
+                    </option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <!-- COUNTY -->
+        <div class="col-md-2">
+            <label class="form-label">County</label>
+            <select name="county" class="form-select">
+                <option value="">All</option>
+                {% for c in county_list %}
+                    <option value="{{ c }}"
+                        {% if c == selected_county %}selected{% endif %}>
+                        {{ c }}
+                    </option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <!-- STATUS -->
+        <div class="col-md-2">
+            <label class="form-label">Status</label>
+            <select name="status" class="form-select">
+                <option value="">All</option>
+                {% for status in status_list %}
+                    <option value="{{ status }}"
+                        {% if status == selected_status %}selected{% endif %}>
+                        {{ status }}
+                    </option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <!-- AUCTION DATE -->
+        <div class="col-md-2">
+            <label class="form-label">Auction Date</label>
+            <input type="date"
+                   name="auction_date"
+                   value="{{ selected_date }}"
+                   class="form-control">
+        </div>
+
+        <!-- ACTION BUTTONS -->
+        <div class="col-md-2 d-flex align-items-end">
+            <div class="w-100">
+                <button type="submit" class="btn btn-primary w-100">
+                    Apply
+                </button>
+                <a href="{% url 'miami_auction_list' %}"
+                   class="btn btn-outline-secondary w-100 mt-2">
+                    Reset
+                </a>
+            </div>
+        </div>
+    </form>
+
+    <!-- ================= TABLE ================= -->
+    <div class="table-responsive">
+        <table class="table table-sm table-striped align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th>Auction ID</th>
+                    <th>Prospect</th>
+                    <th>Date</th>
+                    <th>Start</th>
+                    <th>Case #</th>
+                    <th>Property Address</th>
+                    <th>State</th>
+                    <th>County</th>
+                    <th>Status</th>
+                    <th style="width:180px;">Assigned To</th>
+                    <th style="width:120px;">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for auction in auctions %}
+                <tr id="row-{{ auction.id }}">
+                    <td>{{ auction.auction_id }}</td>
+
+                    <!-- PROSPECT TYPE -->
+                    <td>
+                        <span class="badge
+                            {% if auction.prospect_type == 'TD' %}bg-primary
+                            {% elif auction.prospect_type == 'TL' %}bg-success
+                            {% elif auction.prospect_type == 'SS' %}bg-warning text-dark
+                            {% elif auction.prospect_type == 'MF' %}bg-info text-dark
+                            {% else %}bg-secondary{% endif %}">
+                            {{ auction.prospect_type }}
+                        </span>
+                    </td>
+
+                    <td>{{ auction.auction_date }}</td>
+                    <td>{{ auction.start_time }}</td>
+                    <td>{{ auction.case_number }}</td>
+                    <td>{{ auction.property_address }}</td>
+                    <td>{{ auction.state }}</td>
+                    <td>{{ auction.county }}</td>
+                    <td>{{ auction.auction_status }}</td>
+
+                    <!-- ASSIGN USER -->
+                    <td>
+                        <select class="form-select form-select-sm assign-user"
+                                data-auction-id="{{ auction.id }}">
+                            <option value="">Unassigned</option>
+                            {% for user in users %}
+                                <option value="{{ user.id }}"
+                                    {% if auction.assigned_to_id == user.id %}selected{% endif %}>
+                                    {{ user.username }}
+                                </option>
+                            {% endfor %}
+                        </select>
+                        <small class="text-success d-none"
+                               id="saved-{{ auction.id }}">Saved</small>
+                    </td>
+
+                    <!-- ACTIONS -->
+                    <td class="text-center">
+                        <a href="{% url 'miami_auction_edit' auction.id %}"
+                           class="btn btn-sm btn-outline-primary">
+                            Edit
+                        </a>
+                        <a href="{% url 'miami_auction_delete' auction.id %}"
+                           class="btn btn-sm btn-outline-danger">
+                            Delete
+                        </a>
+                    </td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="11" class="text-center">
+                        No auction records found.
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ================= PAGINATION ================= -->
+    {% if is_paginated %}
+    <nav class="mt-3">
+        <ul class="pagination justify-content-center">
+
+            {% if page_obj.has_previous %}
+            <li class="page-item">
+                <a class="page-link"
+                   href="?page={{ page_obj.previous_page_number }}{% if query_string %}&{{ query_string }}{% endif %}">
+                    Previous
+                </a>
+            </li>
+            {% endif %}
+
+            <li class="page-item active">
+                <span class="page-link">
+                    Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
+                </span>
+            </li>
+
+            {% if page_obj.has_next %}
+            <li class="page-item">
+                <a class="page-link"
+                   href="?page={{ page_obj.next_page_number }}{% if query_string %}&{{ query_string }}{% endif %}">
+                    Next
+                </a>
+            </li>
+            {% endif %}
+
+        </ul>
+    </nav>
+    {% endif %}
+
+</div>
+
+<!-- ================= ASSIGNMENT SCRIPT ================= -->
+<script>
+document.querySelectorAll(".assign-user").forEach(select => {
+    select.addEventListener("change", function () {
+        const auctionId = this.dataset.auctionId;
+        const userId = this.value;
+        const savedLabel = document.getElementById(`saved-${auctionId}`);
+
+        fetch("{% url 'assign_miami_auction' %}", {
+            method: "POST",
+            headers: {
+                "X-CSRFToken": "{{ csrf_token }}",
+                "Content-Type": "application/x-www-form-urlencoded"
+            },
+            body: new URLSearchParams({
+                auction_id: auctionId,
+                user_id: userId
+            })
+        })
+        .then(res => res.json())
+        .then(data => {
+            if (data.success) {
+                savedLabel.classList.remove("d-none");
+                setTimeout(() => savedLabel.classList.add("d-none"), 1500);
+            } else {
+                alert(data.error || "Assignment failed");
+            }
+        })
+        .catch(() => alert("Server error"));
+    });
+});
+</script>
+
+{% endblock %}

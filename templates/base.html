@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>{% block title %}System{% endblock %}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body {
+    background:#f4f6fb;
+    margin:0;
+}
+
+/* ===== STICKY HEADER ===== */
+.header-wrapper {
+    position:sticky;
+    top:0;
+    z-index:999;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* ===== CONTACT BAR ===== */
+.top-bar {
+    background:linear-gradient(90deg,#6a2c91,#2b7cd3);
+    color:white;
+    font-size:13px;
+    padding:4px 18px;
+    display:flex;
+    justify-content:flex-end;
+    gap:20px;
+}
+
+/* ===== MAIN HEADER ===== */
+.main-header {
+    display:flex;
+    align-items:center;
+    background:linear-gradient(90deg,#6a2c91 60%, #2b7cd3);
+    padding:10px 20px;
+    position:relative;
+}
+
+/* ===== TAGLINE ===== */
+.tagline {
+    font-size:12px;
+    color:white;
+    opacity:.9;
+}
+
+/* ===== SLANTED DIVIDER ===== */
+.slanted-divider {
+    width:170px;
+    height:100%;
+    background:#e8e8e8;
+    position:absolute;
+    right:250px;
+    top:0;
+    transform:skewX(-35deg);
+    z-index:1;
+}
+
+/* ===== RIGHT NAV ===== */
+.header-right {
+    margin-left:auto;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    z-index:2;
+}
+
+/* ===== MENU PILL ===== */
+.menu-pill {
+    background:#e5e5e5;
+    border-radius:40px;
+    padding:4px 8px;
+    display:flex;
+    align-items:center;
+    gap:4px;
+}
+
+/* ===== NAV BUTTON ===== */
+.pill-btn {
+    padding:6px 14px;
+    border-radius:30px;
+    color:#333;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+    display:flex;
+    align-items:center;
+}
+
+.pill-btn:hover {
+    background:#d5d5d5;
+}
+
+/* ===== USER BUTTON ===== */
+.user-btn {
+    background:linear-gradient(90deg,#ff2f92,#d91a78);
+    border:none;
+    color:white;
+    padding:6px 16px;
+    border-radius:30px;
+}
+
+/* ===== DROPDOWN HOVER ===== */
+.dropdown-menu .dropdown-item:hover {
+    background:#f0f0f0;
+}
+
+/* ===== CONTENT WRAPPER ===== */
+.content-wrapper {
+    margin:15px 25px 25px 25px;
+    padding:22px;
+    background:white;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header-wrapper">
+
+    <!-- CONTACT BAR -->
+    <div class="top-bar">
+        <span>📞 0120-4001-002</span>
+        <span>✉ support@example.com</span>
+    </div>
+
+    <!-- MAIN HEADER -->
+    <div class="main-header">
+
+        <!-- LOGO -->
+        <div>
+            <span style="font-size: 32px; font-weight: bold; color:white;">
+                SSSys<sup style="font-size: 18px; vertical-align: super; font-weight: bold;">TM</sup>
+            </span>
+
+            <div class="tagline">
+                Auction Data Tracking & Foreclosure Insights
+            </div>
+        </div>
+
+        <div class="slanted-divider"></div>
+
+        <div class="header-right">
+
+            <!-- MENU -->
+            <div class="menu-pill">
+
+                {% if user.is_authenticated %}
+
+                    {% if request.resolver_match.url_name != "dashboard" %}
+                        <a href="{% url 'dashboard' %}" class="pill-btn">Home</a>
+                    {% endif %}
+
+                    <a href="#" class="pill-btn">Help</a>
+
+                    <!-- ADMIN SETTINGS -->
+                    {% if request.user.role == "ADMIN" %}
+                    <div class="dropdown d-flex align-items-center">
+
+                        <a class="pill-btn dropdown-toggle d-flex align-items-center"
+                           data-bs-toggle="dropdown">
+                            Settings
+                        </a>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="{% url 'manage_users' %}">
+                                    Manage Users
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="{% url 'county_manage' %}">
+                                    Manage Counties
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="{% url 'scraper-page' %}">
+                                    Manage Scrapping
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+                    {% endif %}
+
+                {% else %}
+
+                    {% if request.resolver_match.url_name == "login" %}
+                        <a href="#" class="pill-btn">Help</a>
+                        <a href="{% url 'register' %}" class="pill-btn">Register</a>
+
+                    {% elif request.resolver_match.url_name == "register" %}
+                        <a href="#" class="pill-btn">Help</a>
+                        <a href="{% url 'login' %}" class="pill-btn">Login</a>
+
+                    {% else %}
+                        <a href="#" class="pill-btn">Help</a>
+                        <a href="{% url 'login' %}" class="pill-btn">Login</a>
+                        <a href="{% url 'register' %}" class="pill-btn">Register</a>
+                    {% endif %}
+
+                {% endif %}
+
+            </div>
+
+            <!-- USER DROPDOWN -->
+            {% if user.is_authenticated %}
+            <div class="dropdown">
+                <button class="user-btn dropdown-toggle"
+                        data-bs-toggle="dropdown">
+                    {{ request.user.username }}
+                </button>
+
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="#">Profile Settings</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li>
+                        <form method="post" action="{% url 'logout' %}">
+                            {% csrf_token %}
+                            <button class="dropdown-item text-danger">
+                                Logout
+                            </button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+            {% endif %}
+
+        </div>
+    </div>
+</div>
+
+<!-- PAGE CONTENT -->
+<div class="content-wrapper">
+    {% block content %}{% endblock %}
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

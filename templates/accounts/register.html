@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+{% block title %}Register{% endblock %}
+{% load form_tags %}
+
+{% block content %}
+<style>
+    /* ================= REGISTER PAGE ================= */
+    .register-wrapper {
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+    }
+
+    .register-card {
+        width: 100%;
+        max-width: 420px;   /* 👈 keeps it compact */
+        background: #cadadb;
+        border-radius: 14px;
+        padding: 30px;
+        box-shadow: 0 12px 28px rgba(160, 198, 218, 0.1);
+    }
+
+    .register-card h2 {
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 25px;
+        color: #2b2b2b;
+    }
+
+    .register-card .form-control,
+    .register-card .form-select {
+        border-radius: 10px;
+        padding: 10px 12px;
+    }
+
+    .register-card .form-control:focus,
+    .register-card .form-select:focus {
+        border-color: #6a2c91;
+        box-shadow: 0 0 0 0.15rem rgba(106,44,145,0.25);
+    }
+
+    .register-btn {
+        width: 100%;
+        border-radius: 30px;
+        padding: 10px;
+        font-weight: 600;
+        margin-top: 10px;
+    }
+
+    .login-link {
+        text-align: center;
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    .login-link a {
+        font-weight: 600;
+        text-decoration: none;
+    }
+</style>
+
+<div class="register-wrapper">
+    <div class="register-card">
+
+        <h2>Create Account</h2>
+
+        <form method="post">
+            {% csrf_token %}
+
+            {% for field in form %}
+                <div class="mb-3">
+                    <label class="form-label">{{ field.label }}</label>
+                    {{ field|add_class:"form-control" }}
+                    {% if field.errors %}
+                        <div class="text-danger small mt-1">
+                            {{ field.errors|striptags }}
+                        </div>
+                    {% endif %}
+                </div>
+            {% endfor %}
+
+            <!-- ROLE SELECTION -->
+            <div class="mb-3">
+                <label class="form-label">Role</label>
+                <select name="role" class="form-select">
+                    <option value="">Select role</option>
+                    <option value="Admin">Admin</option>
+                    <option value="Manager">Manager</option>
+                    <option value="Staff">Staff Member</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary register-btn">
+                Register
+            </button>
+        </form>
+
+        <div class="login-link">
+            Already have an account?
+            <a href="{% url 'login' %}">Login</a>
+        </div>
+
+    </div>
+</div>
+{% endblock %}

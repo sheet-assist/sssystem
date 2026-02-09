@@ -1,0 +1,3246 @@
+state_code,county_name,base_url,is_active
+AL,Autauga,,TRUE
+AL,Baldwin,,TRUE
+AL,Barbour,,TRUE
+AL,Bibb,,TRUE
+AL,Blount,,TRUE
+AL,Bullock,,TRUE
+AL,Butler,,TRUE
+AL,Calhoun,,TRUE
+AL,Chambers,,TRUE
+AL,Cherokee,,TRUE
+AL,Chilton,,TRUE
+AL,Choctaw,,TRUE
+AL,Clarke,,TRUE
+AL,Clay,,TRUE
+AL,Cleburne,,TRUE
+AL,Coffee,,TRUE
+AL,Colbert,,TRUE
+AL,Conecuh,,TRUE
+AL,Coosa,,TRUE
+AL,Covington,,TRUE
+AL,Crenshaw,,TRUE
+AL,Cullman,,TRUE
+AL,Dale,,TRUE
+AL,Dallas,,TRUE
+AL,DeKalb,,TRUE
+AL,Elmore,,TRUE
+AL,Escambia,,TRUE
+AL,Etowah,,TRUE
+AL,Fayette,,TRUE
+AL,Franklin,,TRUE
+AL,Geneva,,TRUE
+AL,Greene,,TRUE
+AL,Hale,,TRUE
+AL,Henry,,TRUE
+AL,Houston,,TRUE
+AL,Jackson,,TRUE
+AL,Jefferson,,TRUE
+AL,Lamar,,TRUE
+AL,Lauderdale,,TRUE
+AL,Lawrence,,TRUE
+AL,Lee,,TRUE
+AL,Limestone,,TRUE
+AL,Lowndes,,TRUE
+AL,Macon,,TRUE
+AL,Madison,,TRUE
+AL,Marengo,,TRUE
+AL,Marion,,TRUE
+AL,Marshall,,TRUE
+AL,Mobile,,TRUE
+AL,Monroe,,TRUE
+AL,Montgomery,,TRUE
+AL,Morgan,,TRUE
+AL,Perry,,TRUE
+AL,Pickens,,TRUE
+AL,Pike,,TRUE
+AL,Randolph,,TRUE
+AL,Russell,,TRUE
+AL,St. Clair,,TRUE
+AL,Shelby,,TRUE
+AL,Sumter,,TRUE
+AL,Talladega,,TRUE
+AL,Tallapoosa,,TRUE
+AL,Tuscaloosa,,TRUE
+AL,Walker,,TRUE
+AL,Washington,,TRUE
+AL,Wilcox,,TRUE
+AL,Winston,,TRUE
+AK,Aleutians East Borough,,TRUE
+AK,Aleutians West Census Area,,TRUE
+AK,"Anchorage, Municipality of",,TRUE
+AK,Bethel Census Area,,TRUE
+AK,Bristol Bay Borough,,TRUE
+AK,Chugach Census Area,,TRUE
+AK,Copper River Census Area,,TRUE
+AK,Denali Borough,,TRUE
+AK,Dillingham Census Area,,TRUE
+AK,Fairbanks North Star Borough,,TRUE
+AK,Haines Borough,,TRUE
+AK,Hoonah–Angoon Census Area,,TRUE
+AK,"Juneau, City and Borough of",,TRUE
+AK,Kenai Peninsula Borough,,TRUE
+AK,Ketchikan Gateway Borough,,TRUE
+AK,Kodiak Island Borough,,TRUE
+AK,Kusilvak Census Area,,TRUE
+AK,Lake and Peninsula Borough,,TRUE
+AK,Matanuska-Susitna Borough,,TRUE
+AK,Nome Census Area,,TRUE
+AK,North Slope Borough,,TRUE
+AK,Northwest Arctic Borough,,TRUE
+AK,Petersburg Borough,,TRUE
+AK,Prince of Wales – Hyder Census Area,,TRUE
+AK,"Sitka, City and Borough of",,TRUE
+AK,"Skagway, Municipality of",,TRUE
+AK,Southeast Fairbanks Census Area,,TRUE
+AK,"Wrangell, City and Borough of",,TRUE
+AK,"Yakutat, City and Borough of",,TRUE
+AK,Yukon–Koyukuk Census Area,,TRUE
+NA,Eastern District,,TRUE
+NA,Manu'a District,,TRUE
+NA,Rose Atoll (Rose Island),,TRUE
+NA,Swains Island,,TRUE
+NA,Western District,,TRUE
+AZ,Apache,,TRUE
+AZ,Cochise,,TRUE
+AZ,Coconino,,TRUE
+AZ,Gila,,TRUE
+AZ,Graham,,TRUE
+AZ,Greenlee,,TRUE
+AZ,La Paz,,TRUE
+AZ,Maricopa,,TRUE
+AZ,Mohave,,TRUE
+AZ,Navajo,,TRUE
+AZ,Pima,,TRUE
+AZ,Pinal,,TRUE
+AZ,Santa Cruz,,TRUE
+AZ,Yavapai,,TRUE
+AZ,Yuma,,TRUE
+AR,Arkansas,,TRUE
+AR,Ashley,,TRUE
+AR,Baxter,,TRUE
+AR,Benton,,TRUE
+AR,Boone,,TRUE
+AR,Bradley,,TRUE
+AR,Calhoun,,TRUE
+AR,Carroll,,TRUE
+AR,Chicot,,TRUE
+AR,Clark,,TRUE
+AR,Clay,,TRUE
+AR,Cleburne,,TRUE
+AR,Cleveland,,TRUE
+AR,Columbia,,TRUE
+AR,Conway,,TRUE
+AR,Craighead,,TRUE
+AR,Crawford,,TRUE
+AR,Crittenden,,TRUE
+AR,Cross,,TRUE
+AR,Dallas,,TRUE
+AR,Desha,,TRUE
+AR,Drew,,TRUE
+AR,Faulkner,,TRUE
+AR,Franklin,,TRUE
+AR,Fulton,,TRUE
+AR,Garland,,TRUE
+AR,Grant,,TRUE
+AR,Greene,,TRUE
+AR,Hempstead,,TRUE
+AR,Hot Spring,,TRUE
+AR,Howard,,TRUE
+AR,Independence,,TRUE
+AR,Izard,,TRUE
+AR,Jackson,,TRUE
+AR,Jefferson,,TRUE
+AR,Johnson,,TRUE
+AR,Lafayette,,TRUE
+AR,Lawrence,,TRUE
+AR,Lee,,TRUE
+AR,Lincoln,,TRUE
+AR,Little River,,TRUE
+AR,Logan,,TRUE
+AR,Lonoke,,TRUE
+AR,Madison,,TRUE
+AR,Marion,,TRUE
+AR,Miller,,TRUE
+AR,Mississippi,,TRUE
+AR,Monroe,,TRUE
+AR,Montgomery,,TRUE
+AR,Nevada,,TRUE
+AR,Newton,,TRUE
+AR,Ouachita,,TRUE
+AR,Perry,,TRUE
+AR,Phillips,,TRUE
+AR,Pike,,TRUE
+AR,Poinsett,,TRUE
+AR,Polk,,TRUE
+AR,Pope,,TRUE
+AR,Prairie,,TRUE
+AR,Pulaski,,TRUE
+AR,Randolph,,TRUE
+AR,St. Francis,,TRUE
+AR,Saline,,TRUE
+AR,Scott,,TRUE
+AR,Searcy,,TRUE
+AR,Sebastian,,TRUE
+AR,Sevier,,TRUE
+AR,Sharp,,TRUE
+AR,Stone,,TRUE
+AR,Union,,TRUE
+AR,Van Buren,,TRUE
+AR,Washington,,TRUE
+AR,White,,TRUE
+AR,Woodruff,,TRUE
+AR,Yell,,TRUE
+CA,Alameda,,TRUE
+CA,Alpine,,TRUE
+CA,Amador,,TRUE
+CA,Butte,,TRUE
+CA,Calaveras,,TRUE
+CA,Colusa,,TRUE
+CA,Contra Costa,,TRUE
+CA,Del Norte,,TRUE
+CA,El Dorado,,TRUE
+CA,Fresno,,TRUE
+CA,Glenn,,TRUE
+CA,Humboldt,,TRUE
+CA,Imperial,,TRUE
+CA,Inyo,,TRUE
+CA,Kern,,TRUE
+CA,Kings,,TRUE
+CA,Lake,,TRUE
+CA,Lassen,,TRUE
+CA,Los Angeles,,TRUE
+CA,Madera,,TRUE
+CA,Marin,,TRUE
+CA,Mariposa,,TRUE
+CA,Mendocino,,TRUE
+CA,Merced,,TRUE
+CA,Modoc,,TRUE
+CA,Mono,,TRUE
+CA,Monterey,,TRUE
+CA,Napa,,TRUE
+CA,Nevada,,TRUE
+CA,Orange,,TRUE
+CA,Placer,,TRUE
+CA,Plumas,,TRUE
+CA,Riverside,,TRUE
+CA,Sacramento,,TRUE
+CA,San Benito,,TRUE
+CA,San Bernardino,,TRUE
+CA,San Diego,,TRUE
+CA,"San Francisco, City and County of",,TRUE
+CA,San Joaquin,,TRUE
+CA,San Luis Obispo,,TRUE
+CA,San Mateo,,TRUE
+CA,Santa Barbara,,TRUE
+CA,Santa Clara,,TRUE
+CA,Santa Cruz,,TRUE
+CA,Shasta,,TRUE
+CA,Sierra,,TRUE
+CA,Siskiyou,,TRUE
+CA,Solano,,TRUE
+CA,Sonoma,,TRUE
+CA,Stanislaus,,TRUE
+CA,Sutter,,TRUE
+CA,Tehama,,TRUE
+CA,Trinity,,TRUE
+CA,Tulare,,TRUE
+CA,Tuolumne,,TRUE
+CA,Ventura,,TRUE
+CA,Yolo,,TRUE
+CA,Yuba,,TRUE
+CO,Adams,,TRUE
+CO,Alamosa,,TRUE
+CO,Arapahoe,,TRUE
+CO,Archuleta,,TRUE
+CO,Baca,,TRUE
+CO,Bent,,TRUE
+CO,Boulder,,TRUE
+CO,"Broomfield, City and County of",,TRUE
+CO,Chaffee,,TRUE
+CO,Cheyenne,,TRUE
+CO,Clear Creek,,TRUE
+CO,Conejos,,TRUE
+CO,Costilla,,TRUE
+CO,Crowley,,TRUE
+CO,Custer,,TRUE
+CO,Delta,,TRUE
+CO,"Denver, City and County of",,TRUE
+CO,Dolores,,TRUE
+CO,Douglas,,TRUE
+CO,Eagle,,TRUE
+CO,Elbert,,TRUE
+CO,El Paso,,TRUE
+CO,Fremont,,TRUE
+CO,Garfield,,TRUE
+CO,Gilpin,,TRUE
+CO,Grand,,TRUE
+CO,Gunnison,,TRUE
+CO,Hinsdale,,TRUE
+CO,Huerfano,,TRUE
+CO,Jackson,,TRUE
+CO,Jefferson,,TRUE
+CO,Kiowa,,TRUE
+CO,Kit Carson,,TRUE
+CO,Lake,,TRUE
+CO,La Plata,,TRUE
+CO,Larimer,,TRUE
+CO,Las Animas,,TRUE
+CO,Lincoln,,TRUE
+CO,Logan,,TRUE
+CO,Mesa,,TRUE
+CO,Mineral,,TRUE
+CO,Moffat,,TRUE
+CO,Montezuma,,TRUE
+CO,Montrose,,TRUE
+CO,Morgan,,TRUE
+CO,Otero,,TRUE
+CO,Ouray,,TRUE
+CO,Park,,TRUE
+CO,Phillips,,TRUE
+CO,Pitkin,,TRUE
+CO,Prowers,,TRUE
+CO,Pueblo,,TRUE
+CO,Rio Blanco,,TRUE
+CO,Rio Grande,,TRUE
+CO,Routt,,TRUE
+CO,Saguache,,TRUE
+CO,San Juan,,TRUE
+CO,San Miguel,,TRUE
+CO,Sedgwick,,TRUE
+CO,Summit,,TRUE
+CO,Teller,,TRUE
+CO,Washington,,TRUE
+CO,Weld,,TRUE
+CO,Yuma,,TRUE
+CT,Fairfield,,TRUE
+CT,Hartford,,TRUE
+CT,Litchfield,,TRUE
+CT,Middlesex,,TRUE
+CT,New Haven,,TRUE
+CT,New London,,TRUE
+CT,Tolland,,TRUE
+CT,Windham,,TRUE
+DE,Kent,,TRUE
+DE,New Castle,,TRUE
+DE,Sussex,,TRUE
+NA,District of Columbia,,TRUE
+FL,Alachua,,TRUE
+FL,Baker,,TRUE
+FL,Bay,,TRUE
+FL,Bradford,,TRUE
+FL,Brevard,,TRUE
+FL,Broward,,TRUE
+FL,Calhoun,,TRUE
+FL,Charlotte,,TRUE
+FL,Citrus,,TRUE
+FL,Clay,,TRUE
+FL,Collier,,TRUE
+FL,Columbia,,TRUE
+FL,DeSoto,,TRUE
+FL,Dixie,,TRUE
+FL,Duval,,TRUE
+FL,Escambia,,TRUE
+FL,Flagler,,TRUE
+FL,Franklin,,TRUE
+FL,Gadsden,,TRUE
+FL,Gilchrist,,TRUE
+FL,Glades,,TRUE
+FL,Gulf,,TRUE
+FL,Hamilton,,TRUE
+FL,Hardee,,TRUE
+FL,Hendry,,TRUE
+FL,Hernando,,TRUE
+FL,Highlands,,TRUE
+FL,Hillsborough,,TRUE
+FL,Holmes,,TRUE
+FL,Indian River,,TRUE
+FL,Jackson,,TRUE
+FL,Jefferson,,TRUE
+FL,Lafayette,,TRUE
+FL,Lake,,TRUE
+FL,Lee,,TRUE
+FL,Leon,,TRUE
+FL,Levy,,TRUE
+FL,Liberty,,TRUE
+FL,Madison,,TRUE
+FL,Manatee,,TRUE
+FL,Marion,,TRUE
+FL,Martin,,TRUE
+FL,Miami-Dade,,TRUE
+FL,Monroe,,TRUE
+FL,Nassau,,TRUE
+FL,Okaloosa,,TRUE
+FL,Okeechobee,,TRUE
+FL,Orange,,TRUE
+FL,Osceola,,TRUE
+FL,Palm Beach,,TRUE
+FL,Pasco,,TRUE
+FL,Pinellas,,TRUE
+FL,Polk,,TRUE
+FL,Putnam,,TRUE
+FL,St. Johns,,TRUE
+FL,St. Lucie,,TRUE
+FL,Santa Rosa,,TRUE
+FL,Sarasota,,TRUE
+FL,Seminole,,TRUE
+FL,Sumter,,TRUE
+FL,Suwannee,,TRUE
+FL,Taylor,,TRUE
+FL,Union,,TRUE
+FL,Volusia,,TRUE
+FL,Wakulla,,TRUE
+FL,Walton,,TRUE
+FL,Washington,,TRUE
+GA,Appling,,TRUE
+GA,Atkinson,,TRUE
+GA,Bacon,,TRUE
+GA,Baker,,TRUE
+GA,Baldwin,,TRUE
+GA,Banks,,TRUE
+GA,Barrow,,TRUE
+GA,Bartow,,TRUE
+GA,Ben Hill,,TRUE
+GA,Berrien,,TRUE
+GA,Bibb,,TRUE
+GA,Bleckley,,TRUE
+GA,Brantley,,TRUE
+GA,Brooks,,TRUE
+GA,Bryan,,TRUE
+GA,Bulloch,,TRUE
+GA,Burke,,TRUE
+GA,Butts,,TRUE
+GA,Calhoun,,TRUE
+GA,Camden,,TRUE
+GA,Candler,,TRUE
+GA,Carroll,,TRUE
+GA,Catoosa,,TRUE
+GA,Charlton,,TRUE
+GA,Chatham,,TRUE
+GA,Chattahoochee,,TRUE
+GA,Chattooga,,TRUE
+GA,Cherokee,,TRUE
+GA,Clarke,,TRUE
+GA,Clay,,TRUE
+GA,Clayton,,TRUE
+GA,Clinch,,TRUE
+GA,Cobb,,TRUE
+GA,Coffee,,TRUE
+GA,Colquitt,,TRUE
+GA,Columbia,,TRUE
+GA,Cook,,TRUE
+GA,Coweta,,TRUE
+GA,Crawford,,TRUE
+GA,Crisp,,TRUE
+GA,Dade,,TRUE
+GA,Dawson,,TRUE
+GA,Decatur,,TRUE
+GA,DeKalb,,TRUE
+GA,Dodge,,TRUE
+GA,Dooly,,TRUE
+GA,Dougherty,,TRUE
+GA,Douglas,,TRUE
+GA,Early,,TRUE
+GA,Echols,,TRUE
+GA,Effingham,,TRUE
+GA,Elbert,,TRUE
+GA,Emanuel,,TRUE
+GA,Evans,,TRUE
+GA,Fannin,,TRUE
+GA,Fayette,,TRUE
+GA,Floyd,,TRUE
+GA,Forsyth,,TRUE
+GA,Franklin,,TRUE
+GA,Fulton,,TRUE
+GA,Gilmer,,TRUE
+GA,Glascock,,TRUE
+GA,Glynn,,TRUE
+GA,Gordon,,TRUE
+GA,Grady,,TRUE
+GA,Greene,,TRUE
+GA,Gwinnett,,TRUE
+GA,Habersham,,TRUE
+GA,Hall,,TRUE
+GA,Hancock,,TRUE
+GA,Haralson,,TRUE
+GA,Harris,,TRUE
+GA,Hart,,TRUE
+GA,Heard,,TRUE
+GA,Henry,,TRUE
+GA,Houston,,TRUE
+GA,Irwin,,TRUE
+GA,Jackson,,TRUE
+GA,Jasper,,TRUE
+GA,Jeff Davis,,TRUE
+GA,Jefferson,,TRUE
+GA,Jenkins,,TRUE
+GA,Johnson,,TRUE
+GA,Jones,,TRUE
+GA,Lamar,,TRUE
+GA,Lanier,,TRUE
+GA,Laurens,,TRUE
+GA,Lee,,TRUE
+GA,Liberty,,TRUE
+GA,Lincoln,,TRUE
+GA,Long,,TRUE
+GA,Lowndes,,TRUE
+GA,Lumpkin,,TRUE
+GA,McDuffie,,TRUE
+GA,McIntosh,,TRUE
+GA,Macon,,TRUE
+GA,Madison,,TRUE
+GA,Marion,,TRUE
+GA,Meriwether,,TRUE
+GA,Miller,,TRUE
+GA,Mitchell,,TRUE
+GA,Monroe,,TRUE
+GA,Montgomery,,TRUE
+GA,Morgan,,TRUE
+GA,Murray,,TRUE
+GA,Muscogee,,TRUE
+GA,Newton,,TRUE
+GA,Oconee,,TRUE
+GA,Oglethorpe,,TRUE
+GA,Paulding,,TRUE
+GA,Peach,,TRUE
+GA,Pickens,,TRUE
+GA,Pierce,,TRUE
+GA,Pike,,TRUE
+GA,Polk,,TRUE
+GA,Pulaski,,TRUE
+GA,Putnam,,TRUE
+GA,Quitman,,TRUE
+GA,Rabun,,TRUE
+GA,Randolph,,TRUE
+GA,Richmond,,TRUE
+GA,Rockdale,,TRUE
+GA,Schley,,TRUE
+GA,Screven,,TRUE
+GA,Seminole,,TRUE
+GA,Spalding,,TRUE
+GA,Stephens,,TRUE
+GA,Stewart,,TRUE
+GA,Sumter,,TRUE
+GA,Talbot,,TRUE
+GA,Taliaferro,,TRUE
+GA,Tattnall,,TRUE
+GA,Taylor,,TRUE
+GA,Telfair,,TRUE
+GA,Terrell,,TRUE
+GA,Thomas,,TRUE
+GA,Tift,,TRUE
+GA,Toombs,,TRUE
+GA,Towns,,TRUE
+GA,Treutlen,,TRUE
+GA,Troup,,TRUE
+GA,Turner,,TRUE
+GA,Twiggs,,TRUE
+GA,Union,,TRUE
+GA,Upson,,TRUE
+GA,Walker,,TRUE
+GA,Walton,,TRUE
+GA,Ware,,TRUE
+GA,Warren,,TRUE
+GA,Washington,,TRUE
+GA,Wayne,,TRUE
+GA,Webster,,TRUE
+GA,Wheeler,,TRUE
+GA,White,,TRUE
+GA,Whitfield,,TRUE
+GA,Wilcox,,TRUE
+GA,Wilkes,,TRUE
+GA,Wilkinson,,TRUE
+GA,Worth,,TRUE
+NA,Guam,,TRUE
+NA,Hawaii,,TRUE
+NA,"Honolulu, City and County of",,TRUE
+NA,Kalawao,,TRUE
+NA,Kauai,,TRUE
+NA,Maui,,TRUE
+ID,Ada,,TRUE
+ID,Adams,,TRUE
+ID,Bannock,,TRUE
+ID,Bear Lake,,TRUE
+ID,Benewah,,TRUE
+ID,Bingham,,TRUE
+ID,Blaine,,TRUE
+ID,Boise,,TRUE
+ID,Bonner,,TRUE
+ID,Bonneville,,TRUE
+ID,Boundary,,TRUE
+ID,Butte,,TRUE
+ID,Camas,,TRUE
+ID,Canyon,,TRUE
+ID,Caribou,,TRUE
+ID,Cassia,,TRUE
+ID,Clark,,TRUE
+ID,Clearwater,,TRUE
+ID,Custer,,TRUE
+ID,Elmore,,TRUE
+ID,Franklin,,TRUE
+ID,Fremont,,TRUE
+ID,Gem,,TRUE
+ID,Gooding,,TRUE
+ID,Idaho,,TRUE
+ID,Jefferson,,TRUE
+ID,Jerome,,TRUE
+ID,Kootenai,,TRUE
+ID,Latah,,TRUE
+ID,Lemhi,,TRUE
+ID,Lewis,,TRUE
+ID,Lincoln,,TRUE
+ID,Madison,,TRUE
+ID,Minidoka,,TRUE
+ID,Nez Perce,,TRUE
+ID,Oneida,,TRUE
+ID,Owyhee,,TRUE
+ID,Payette,,TRUE
+ID,Power,,TRUE
+ID,Shoshone,,TRUE
+ID,Teton,,TRUE
+ID,Twin Falls,,TRUE
+ID,Valley,,TRUE
+ID,Washington,,TRUE
+IL,Adams,,TRUE
+IL,Alexander,,TRUE
+IL,Bond,,TRUE
+IL,Boone,,TRUE
+IL,Brown,,TRUE
+IL,Bureau,,TRUE
+IL,Calhoun,,TRUE
+IL,Carroll,,TRUE
+IL,Cass,,TRUE
+IL,Champaign,,TRUE
+IL,Christian,,TRUE
+IL,Clark,,TRUE
+IL,Clay,,TRUE
+IL,Clinton,,TRUE
+IL,Coles,,TRUE
+IL,Cook,,TRUE
+IL,Crawford,,TRUE
+IL,Cumberland,,TRUE
+IL,DeKalb,,TRUE
+IL,DeWitt,,TRUE
+IL,Douglas,,TRUE
+IL,DuPage,,TRUE
+IL,Edgar,,TRUE
+IL,Edwards,,TRUE
+IL,Effingham,,TRUE
+IL,Fayette,,TRUE
+IL,Ford,,TRUE
+IL,Franklin,,TRUE
+IL,Fulton,,TRUE
+IL,Gallatin,,TRUE
+IL,Greene,,TRUE
+IL,Grundy,,TRUE
+IL,Hamilton,,TRUE
+IL,Hancock,,TRUE
+IL,Hardin,,TRUE
+IL,Henderson,,TRUE
+IL,Henry,,TRUE
+IL,Iroquois,,TRUE
+IL,Jackson,,TRUE
+IL,Jasper,,TRUE
+IL,Jefferson,,TRUE
+IL,Jersey,,TRUE
+IL,Jo Daviess,,TRUE
+IL,Johnson,,TRUE
+IL,Kane,,TRUE
+IL,Kankakee,,TRUE
+IL,Kendall,,TRUE
+IL,Knox,,TRUE
+IL,Lake,,TRUE
+IL,LaSalle,,TRUE
+IL,Lawrence,,TRUE
+IL,Lee,,TRUE
+IL,Livingston,,TRUE
+IL,Logan,,TRUE
+IL,McDonough,,TRUE
+IL,McHenry,,TRUE
+IL,McLean,,TRUE
+IL,Macon,,TRUE
+IL,Macoupin,,TRUE
+IL,Madison,,TRUE
+IL,Marion,,TRUE
+IL,Marshall,,TRUE
+IL,Mason,,TRUE
+IL,Massac,,TRUE
+IL,Menard,,TRUE
+IL,Mercer,,TRUE
+IL,Monroe,,TRUE
+IL,Montgomery,,TRUE
+IL,Morgan,,TRUE
+IL,Moultrie,,TRUE
+IL,Ogle,,TRUE
+IL,Peoria,,TRUE
+IL,Perry,,TRUE
+IL,Piatt,,TRUE
+IL,Pike,,TRUE
+IL,Pope,,TRUE
+IL,Pulaski,,TRUE
+IL,Putnam,,TRUE
+IL,Randolph,,TRUE
+IL,Richland,,TRUE
+IL,Rock Island,,TRUE
+IL,St. Clair,,TRUE
+IL,Saline,,TRUE
+IL,Sangamon,,TRUE
+IL,Schuyler,,TRUE
+IL,Scott,,TRUE
+IL,Shelby,,TRUE
+IL,Stark,,TRUE
+IL,Stephenson,,TRUE
+IL,Tazewell,,TRUE
+IL,Union,,TRUE
+IL,Vermilion,,TRUE
+IL,Wabash,,TRUE
+IL,Warren,,TRUE
+IL,Washington,,TRUE
+IL,Wayne,,TRUE
+IL,White,,TRUE
+IL,Whiteside,,TRUE
+IL,Will,,TRUE
+IL,Williamson,,TRUE
+IL,Winnebago,,TRUE
+IL,Woodford,,TRUE
+IN,Adams,,TRUE
+IN,Allen,,TRUE
+IN,Bartholomew,,TRUE
+IN,Benton,,TRUE
+IN,Blackford,,TRUE
+IN,Boone,,TRUE
+IN,Brown,,TRUE
+IN,Carroll,,TRUE
+IN,Cass,,TRUE
+IN,Clark,,TRUE
+IN,Clay,,TRUE
+IN,Clinton,,TRUE
+IN,Crawford,,TRUE
+IN,Daviess,,TRUE
+IN,Dearborn,,TRUE
+IN,Decatur,,TRUE
+IN,DeKalb,,TRUE
+IN,Delaware,,TRUE
+IN,Dubois,,TRUE
+IN,Elkhart,,TRUE
+IN,Fayette,,TRUE
+IN,Floyd,,TRUE
+IN,Fountain,,TRUE
+IN,Franklin,,TRUE
+IN,Fulton,,TRUE
+IN,Gibson,,TRUE
+IN,Grant,,TRUE
+IN,Greene,,TRUE
+IN,Hamilton,,TRUE
+IN,Hancock,,TRUE
+IN,Harrison,,TRUE
+IN,Hendricks,,TRUE
+IN,Henry,,TRUE
+IN,Howard,,TRUE
+IN,Huntington,,TRUE
+IN,Jackson,,TRUE
+IN,Jasper,,TRUE
+IN,Jay,,TRUE
+IN,Jefferson,,TRUE
+IN,Jennings,,TRUE
+IN,Johnson,,TRUE
+IN,Knox,,TRUE
+IN,Kosciusko,,TRUE
+IN,LaGrange,,TRUE
+IN,Lake,,TRUE
+IN,LaPorte,,TRUE
+IN,Lawrence,,TRUE
+IN,Madison,,TRUE
+IN,Marion,,TRUE
+IN,Marshall,,TRUE
+IN,Martin,,TRUE
+IN,Miami,,TRUE
+IN,Monroe,,TRUE
+IN,Montgomery,,TRUE
+IN,Morgan,,TRUE
+IN,Newton,,TRUE
+IN,Noble,,TRUE
+IN,Ohio,,TRUE
+IN,Orange,,TRUE
+IN,Owen,,TRUE
+IN,Parke,,TRUE
+IN,Perry,,TRUE
+IN,Pike,,TRUE
+IN,Porter,,TRUE
+IN,Posey,,TRUE
+IN,Pulaski,,TRUE
+IN,Putnam,,TRUE
+IN,Randolph,,TRUE
+IN,Ripley,,TRUE
+IN,Rush,,TRUE
+IN,St. Joseph,,TRUE
+IN,Scott,,TRUE
+IN,Shelby,,TRUE
+IN,Spencer,,TRUE
+IN,Starke,,TRUE
+IN,Steuben,,TRUE
+IN,Sullivan,,TRUE
+IN,Switzerland,,TRUE
+IN,Tippecanoe,,TRUE
+IN,Tipton,,TRUE
+IN,Union,,TRUE
+IN,Vanderburgh,,TRUE
+IN,Vermillion,,TRUE
+IN,Vigo,,TRUE
+IN,Wabash,,TRUE
+IN,Warren,,TRUE
+IN,Warrick,,TRUE
+IN,Washington,,TRUE
+IN,Wayne,,TRUE
+IN,Wells,,TRUE
+IN,White,,TRUE
+IN,Whitley,,TRUE
+IA,Adair,,TRUE
+IA,Adams,,TRUE
+IA,Allamakee,,TRUE
+IA,Appanoose,,TRUE
+IA,Audubon,,TRUE
+IA,Benton,,TRUE
+IA,Black Hawk,,TRUE
+IA,Boone,,TRUE
+IA,Bremer,,TRUE
+IA,Buchanan,,TRUE
+IA,Buena Vista,,TRUE
+IA,Butler,,TRUE
+IA,Calhoun,,TRUE
+IA,Carroll,,TRUE
+IA,Cass,,TRUE
+IA,Cedar,,TRUE
+IA,Cerro Gordo,,TRUE
+IA,Cherokee,,TRUE
+IA,Chickasaw,,TRUE
+IA,Clarke,,TRUE
+IA,Clay,,TRUE
+IA,Clayton,,TRUE
+IA,Clinton,,TRUE
+IA,Crawford,,TRUE
+IA,Dallas,,TRUE
+IA,Davis,,TRUE
+IA,Decatur,,TRUE
+IA,Delaware,,TRUE
+IA,Des Moines,,TRUE
+IA,Dickinson,,TRUE
+IA,Dubuque,,TRUE
+IA,Emmet,,TRUE
+IA,Fayette,,TRUE
+IA,Floyd,,TRUE
+IA,Franklin,,TRUE
+IA,Fremont,,TRUE
+IA,Greene,,TRUE
+IA,Grundy,,TRUE
+IA,Guthrie,,TRUE
+IA,Hamilton,,TRUE
+IA,Hancock,,TRUE
+IA,Hardin,,TRUE
+IA,Harrison,,TRUE
+IA,Henry,,TRUE
+IA,Howard,,TRUE
+IA,Humboldt,,TRUE
+IA,Ida,,TRUE
+IA,Iowa,,TRUE
+IA,Jackson,,TRUE
+IA,Jasper,,TRUE
+IA,Jefferson,,TRUE
+IA,Johnson,,TRUE
+IA,Jones,,TRUE
+IA,Keokuk,,TRUE
+IA,Kossuth,,TRUE
+IA,Lee,,TRUE
+IA,Linn,,TRUE
+IA,Louisa,,TRUE
+IA,Lucas,,TRUE
+IA,Lyon,,TRUE
+IA,Madison,,TRUE
+IA,Mahaska,,TRUE
+IA,Marion,,TRUE
+IA,Marshall,,TRUE
+IA,Mills,,TRUE
+IA,Mitchell,,TRUE
+IA,Monona,,TRUE
+IA,Monroe,,TRUE
+IA,Montgomery,,TRUE
+IA,Muscatine,,TRUE
+IA,O'Brien,,TRUE
+IA,Osceola,,TRUE
+IA,Page,,TRUE
+IA,Palo Alto,,TRUE
+IA,Plymouth,,TRUE
+IA,Pocahontas,,TRUE
+IA,Polk,,TRUE
+IA,Pottawattamie,,TRUE
+IA,Poweshiek,,TRUE
+IA,Ringgold,,TRUE
+IA,Sac,,TRUE
+IA,Scott,,TRUE
+IA,Shelby,,TRUE
+IA,Sioux,,TRUE
+IA,Story,,TRUE
+IA,Tama,,TRUE
+IA,Taylor,,TRUE
+IA,Union,,TRUE
+IA,Van Buren,,TRUE
+IA,Wapello,,TRUE
+IA,Warren,,TRUE
+IA,Washington,,TRUE
+IA,Wayne,,TRUE
+IA,Webster,,TRUE
+IA,Winnebago,,TRUE
+IA,Winneshiek,,TRUE
+IA,Woodbury,,TRUE
+IA,Worth,,TRUE
+IA,Wright,,TRUE
+KS,Allen,,TRUE
+KS,Anderson,,TRUE
+KS,Atchison,,TRUE
+KS,Barber,,TRUE
+KS,Barton,,TRUE
+KS,Bourbon,,TRUE
+KS,Brown,,TRUE
+KS,Butler,,TRUE
+KS,Chase,,TRUE
+KS,Chautauqua,,TRUE
+KS,Cherokee,,TRUE
+KS,Cheyenne,,TRUE
+KS,Clark,,TRUE
+KS,Clay,,TRUE
+KS,Cloud,,TRUE
+KS,Coffey,,TRUE
+KS,Comanche,,TRUE
+KS,Cowley,,TRUE
+KS,Crawford,,TRUE
+KS,Decatur,,TRUE
+KS,Dickinson,,TRUE
+KS,Doniphan,,TRUE
+KS,Douglas,,TRUE
+KS,Edwards,,TRUE
+KS,Elk,,TRUE
+KS,Ellis,,TRUE
+KS,Ellsworth,,TRUE
+KS,Finney,,TRUE
+KS,Ford,,TRUE
+KS,Franklin,,TRUE
+KS,Geary,,TRUE
+KS,Gove,,TRUE
+KS,Graham,,TRUE
+KS,Grant,,TRUE
+KS,Gray,,TRUE
+KS,Greeley,,TRUE
+KS,Greenwood,,TRUE
+KS,Hamilton,,TRUE
+KS,Harper,,TRUE
+KS,Harvey,,TRUE
+KS,Haskell,,TRUE
+KS,Hodgeman,,TRUE
+KS,Jackson,,TRUE
+KS,Jefferson,,TRUE
+KS,Jewell,,TRUE
+KS,Johnson,,TRUE
+KS,Kearny,,TRUE
+KS,Kingman,,TRUE
+KS,Kiowa,,TRUE
+KS,Labette,,TRUE
+KS,Lane,,TRUE
+KS,Leavenworth,,TRUE
+KS,Lincoln,,TRUE
+KS,Linn,,TRUE
+KS,Logan,,TRUE
+KS,Lyon,,TRUE
+KS,McPherson,,TRUE
+KS,Marion,,TRUE
+KS,Marshall,,TRUE
+KS,Meade,,TRUE
+KS,Miami,,TRUE
+KS,Mitchell,,TRUE
+KS,Montgomery,,TRUE
+KS,Morris,,TRUE
+KS,Morton,,TRUE
+KS,Nemaha,,TRUE
+KS,Neosho,,TRUE
+KS,Ness,,TRUE
+KS,Norton,,TRUE
+KS,Osage,,TRUE
+KS,Osborne,,TRUE
+KS,Ottawa,,TRUE
+KS,Pawnee,,TRUE
+KS,Phillips,,TRUE
+KS,Pottawatomie,,TRUE
+KS,Pratt,,TRUE
+KS,Rawlins,,TRUE
+KS,Reno,,TRUE
+KS,Republic,,TRUE
+KS,Rice,,TRUE
+KS,Riley,,TRUE
+KS,Rooks,,TRUE
+KS,Rush,,TRUE
+KS,Russell,,TRUE
+KS,Saline,,TRUE
+KS,Scott,,TRUE
+KS,Sedgwick,,TRUE
+KS,Seward,,TRUE
+KS,Shawnee,,TRUE
+KS,Sheridan,,TRUE
+KS,Sherman,,TRUE
+KS,Smith,,TRUE
+KS,Stafford,,TRUE
+KS,Stanton,,TRUE
+KS,Stevens,,TRUE
+KS,Sumner,,TRUE
+KS,Thomas,,TRUE
+KS,Trego,,TRUE
+KS,Wabaunsee,,TRUE
+KS,Wallace,,TRUE
+KS,Washington,,TRUE
+KS,Wichita,,TRUE
+KS,Wilson,,TRUE
+KS,Woodson,,TRUE
+KS,Wyandotte,,TRUE
+KY,Adair,,TRUE
+KY,Allen,,TRUE
+KY,Anderson,,TRUE
+KY,Ballard,,TRUE
+KY,Barren,,TRUE
+KY,Bath,,TRUE
+KY,Bell,,TRUE
+KY,Boone,,TRUE
+KY,Bourbon,,TRUE
+KY,Boyd,,TRUE
+KY,Boyle,,TRUE
+KY,Bracken,,TRUE
+KY,Breathitt,,TRUE
+KY,Breckinridge,,TRUE
+KY,Bullitt,,TRUE
+KY,Butler,,TRUE
+KY,Caldwell,,TRUE
+KY,Calloway,,TRUE
+KY,Campbell,,TRUE
+KY,Carlisle,,TRUE
+KY,Carroll,,TRUE
+KY,Carter,,TRUE
+KY,Casey,,TRUE
+KY,Christian,,TRUE
+KY,Clark,,TRUE
+KY,Clay,,TRUE
+KY,Clinton,,TRUE
+KY,Crittenden,,TRUE
+KY,Cumberland,,TRUE
+KY,Daviess,,TRUE
+KY,Edmonson,,TRUE
+KY,Elliott,,TRUE
+KY,Estill,,TRUE
+KY,Fayette,,TRUE
+KY,Fleming,,TRUE
+KY,Floyd,,TRUE
+KY,Franklin,,TRUE
+KY,Fulton,,TRUE
+KY,Gallatin,,TRUE
+KY,Garrard,,TRUE
+KY,Grant,,TRUE
+KY,Graves,,TRUE
+KY,Grayson,,TRUE
+KY,Green,,TRUE
+KY,Greenup,,TRUE
+KY,Hancock,,TRUE
+KY,Hardin,,TRUE
+KY,Harlan,,TRUE
+KY,Harrison,,TRUE
+KY,Hart,,TRUE
+KY,Henderson,,TRUE
+KY,Henry,,TRUE
+KY,Hickman,,TRUE
+KY,Hopkins,,TRUE
+KY,Jackson,,TRUE
+KY,Jefferson,,TRUE
+KY,Jessamine,,TRUE
+KY,Johnson,,TRUE
+KY,Kenton,,TRUE
+KY,Knott,,TRUE
+KY,Knox,,TRUE
+KY,LaRue,,TRUE
+KY,Laurel,,TRUE
+KY,Lawrence,,TRUE
+KY,Lee,,TRUE
+KY,Leslie,,TRUE
+KY,Letcher,,TRUE
+KY,Lewis,,TRUE
+KY,Lincoln,,TRUE
+KY,Livingston,,TRUE
+KY,Logan,,TRUE
+KY,Lyon,,TRUE
+KY,McCracken,,TRUE
+KY,McCreary,,TRUE
+KY,McLean,,TRUE
+KY,Madison,,TRUE
+KY,Magoffin,,TRUE
+KY,Marion,,TRUE
+KY,Marshall,,TRUE
+KY,Martin,,TRUE
+KY,Mason,,TRUE
+KY,Meade,,TRUE
+KY,Menifee,,TRUE
+KY,Mercer,,TRUE
+KY,Metcalfe,,TRUE
+KY,Monroe,,TRUE
+KY,Montgomery,,TRUE
+KY,Morgan,,TRUE
+KY,Muhlenberg,,TRUE
+KY,Nelson,,TRUE
+KY,Nicholas,,TRUE
+KY,Ohio,,TRUE
+KY,Oldham,,TRUE
+KY,Owen,,TRUE
+KY,Owsley,,TRUE
+KY,Pendleton,,TRUE
+KY,Perry,,TRUE
+KY,Pike,,TRUE
+KY,Powell,,TRUE
+KY,Pulaski,,TRUE
+KY,Robertson,,TRUE
+KY,Rockcastle,,TRUE
+KY,Rowan,,TRUE
+KY,Russell,,TRUE
+KY,Scott,,TRUE
+KY,Shelby,,TRUE
+KY,Simpson,,TRUE
+KY,Spencer,,TRUE
+KY,Taylor,,TRUE
+KY,Todd,,TRUE
+KY,Trigg,,TRUE
+KY,Trimble,,TRUE
+KY,Union,,TRUE
+KY,Warren,,TRUE
+KY,Washington,,TRUE
+KY,Wayne,,TRUE
+KY,Webster,,TRUE
+KY,Whitley,,TRUE
+KY,Wolfe,,TRUE
+KY,Woodford,,TRUE
+LA,Acadia Parish,,TRUE
+LA,Allen Parish,,TRUE
+LA,Ascension Parish,,TRUE
+LA,Assumption Parish,,TRUE
+LA,Avoyelles Parish,,TRUE
+LA,Beauregard Parish,,TRUE
+LA,Bienville Parish,,TRUE
+LA,Bossier Parish,,TRUE
+LA,Caddo Parish,,TRUE
+LA,Calcasieu Parish,,TRUE
+LA,Caldwell Parish,,TRUE
+LA,Cameron Parish,,TRUE
+LA,Catahoula Parish,,TRUE
+LA,Claiborne Parish,,TRUE
+LA,Concordia Parish,,TRUE
+LA,De Soto Parish,,TRUE
+LA,East Baton Rouge Parish,,TRUE
+LA,East Carroll Parish,,TRUE
+LA,East Feliciana Parish,,TRUE
+LA,Evangeline Parish,,TRUE
+LA,Franklin Parish,,TRUE
+LA,Grant Parish,,TRUE
+LA,Iberia Parish,,TRUE
+LA,Iberville Parish,,TRUE
+LA,Jackson Parish,,TRUE
+LA,Jefferson Parish,,TRUE
+LA,Jefferson Davis Parish,,TRUE
+LA,Lafayette Parish,,TRUE
+LA,Lafourche Parish,,TRUE
+LA,LaSalle Parish,,TRUE
+LA,Lincoln Parish,,TRUE
+LA,Livingston Parish,,TRUE
+LA,Madison Parish,,TRUE
+LA,Morehouse Parish,,TRUE
+LA,Natchitoches Parish,,TRUE
+LA,Orleans Parish,,TRUE
+LA,Ouachita Parish,,TRUE
+LA,Plaquemines Parish,,TRUE
+LA,Pointe Coupee Parish,,TRUE
+LA,Rapides Parish,,TRUE
+LA,Red River Parish,,TRUE
+LA,Richland Parish,,TRUE
+LA,Sabine Parish,,TRUE
+LA,St. Bernard Parish,,TRUE
+LA,St. Charles Parish,,TRUE
+LA,St. Helena Parish,,TRUE
+LA,St. James Parish,,TRUE
+LA,St. John the Baptist Parish,,TRUE
+LA,St. Landry Parish,,TRUE
+LA,St. Martin Parish,,TRUE
+LA,St. Mary Parish,,TRUE
+LA,St. Tammany Parish,,TRUE
+LA,Tangipahoa Parish,,TRUE
+LA,Tensas Parish,,TRUE
+LA,Terrebonne Parish,,TRUE
+LA,Union Parish,,TRUE
+LA,Vermilion Parish,,TRUE
+LA,Vernon Parish,,TRUE
+LA,Washington Parish,,TRUE
+LA,Webster Parish,,TRUE
+LA,West Baton Rouge Parish,,TRUE
+LA,West Carroll Parish,,TRUE
+LA,West Feliciana Parish,,TRUE
+LA,Winn Parish,,TRUE
+ME,Androscoggin,,TRUE
+ME,Aroostook,,TRUE
+ME,Cumberland,,TRUE
+ME,Franklin,,TRUE
+ME,Hancock,,TRUE
+ME,Kennebec,,TRUE
+ME,Knox,,TRUE
+ME,Lincoln,,TRUE
+ME,Oxford,,TRUE
+ME,Penobscot,,TRUE
+ME,Piscataquis,,TRUE
+ME,Sagadahoc,,TRUE
+ME,Somerset,,TRUE
+ME,Waldo,,TRUE
+ME,Washington,,TRUE
+ME,York,,TRUE
+MD,Allegany,,TRUE
+MD,Anne Arundel,,TRUE
+MD,Baltimore,,TRUE
+MD,Calvert,,TRUE
+MD,Caroline,,TRUE
+MD,Carroll,,TRUE
+MD,Cecil,,TRUE
+MD,Charles,,TRUE
+MD,Dorchester,,TRUE
+MD,Frederick,,TRUE
+MD,Garrett,,TRUE
+MD,Harford,,TRUE
+MD,Howard,,TRUE
+MD,Kent,,TRUE
+MD,Montgomery,,TRUE
+MD,Prince George's,,TRUE
+MD,Queen Anne's,,TRUE
+MD,St. Mary's,,TRUE
+MD,Somerset,,TRUE
+MD,Talbot,,TRUE
+MD,Washington,,TRUE
+MD,Wicomico,,TRUE
+MD,Worcester,,TRUE
+MD,Baltimore City,,TRUE
+MA,Barnstable,,TRUE
+MA,Berkshire,,TRUE
+MA,Bristol,,TRUE
+MA,Dukes,,TRUE
+MA,Essex,,TRUE
+MA,Franklin,,TRUE
+MA,Hampden,,TRUE
+MA,Hampshire,,TRUE
+MA,Middlesex,,TRUE
+MA,"Nantucket, Town and County of",,TRUE
+MA,Norfolk,,TRUE
+MA,Plymouth,,TRUE
+MA,Suffolk,,TRUE
+MA,Worcester,,TRUE
+MI,Alcona,,TRUE
+MI,Alger,,TRUE
+MI,Allegan,,TRUE
+MI,Alpena,,TRUE
+MI,Antrim,,TRUE
+MI,Arenac,,TRUE
+MI,Baraga,,TRUE
+MI,Barry,,TRUE
+MI,Bay,,TRUE
+MI,Benzie,,TRUE
+MI,Berrien,,TRUE
+MI,Branch,,TRUE
+MI,Calhoun,,TRUE
+MI,Cass,,TRUE
+MI,Charlevoix,,TRUE
+MI,Cheboygan,,TRUE
+MI,Chippewa,,TRUE
+MI,Clare,,TRUE
+MI,Clinton,,TRUE
+MI,Crawford,,TRUE
+MI,Delta,,TRUE
+MI,Dickinson,,TRUE
+MI,Eaton,,TRUE
+MI,Emmet,,TRUE
+MI,Genesee,,TRUE
+MI,Gladwin,,TRUE
+MI,Gogebic,,TRUE
+MI,Grand Traverse,,TRUE
+MI,Gratiot,,TRUE
+MI,Hillsdale,,TRUE
+MI,Houghton,,TRUE
+MI,Huron,,TRUE
+MI,Ingham,,TRUE
+MI,Ionia,,TRUE
+MI,Iosco,,TRUE
+MI,Iron,,TRUE
+MI,Isabella,,TRUE
+MI,Jackson,,TRUE
+MI,Kalamazoo,,TRUE
+MI,Kalkaska,,TRUE
+MI,Kent,,TRUE
+MI,Keweenaw,,TRUE
+MI,Lake,,TRUE
+MI,Lapeer,,TRUE
+MI,Leelanau,,TRUE
+MI,Lenawee,,TRUE
+MI,Livingston,,TRUE
+MI,Luce,,TRUE
+MI,Mackinac,,TRUE
+MI,Macomb,,TRUE
+MI,Manistee,,TRUE
+MI,Marquette,,TRUE
+MI,Mason,,TRUE
+MI,Mecosta,,TRUE
+MI,Menominee,,TRUE
+MI,Midland,,TRUE
+MI,Missaukee,,TRUE
+MI,Monroe,,TRUE
+MI,Montcalm,,TRUE
+MI,Montmorency,,TRUE
+MI,Muskegon,,TRUE
+MI,Newaygo,,TRUE
+MI,Oakland,,TRUE
+MI,Oceana,,TRUE
+MI,Ogemaw,,TRUE
+MI,Ontonagon,,TRUE
+MI,Osceola,,TRUE
+MI,Oscoda,,TRUE
+MI,Otsego,,TRUE
+MI,Ottawa,,TRUE
+MI,Presque Isle,,TRUE
+MI,Roscommon,,TRUE
+MI,Saginaw,,TRUE
+MI,St. Clair,,TRUE
+MI,St. Joseph,,TRUE
+MI,Sanilac,,TRUE
+MI,Schoolcraft,,TRUE
+MI,Shiawassee,,TRUE
+MI,Tuscola,,TRUE
+MI,Van Buren,,TRUE
+MI,Washtenaw,,TRUE
+MI,Wayne,,TRUE
+MI,Wexford,,TRUE
+MN,Aitkin,,TRUE
+MN,Anoka,,TRUE
+MN,Becker,,TRUE
+MN,Beltrami,,TRUE
+MN,Benton,,TRUE
+MN,Big Stone,,TRUE
+MN,Blue Earth,,TRUE
+MN,Brown,,TRUE
+MN,Carlton,,TRUE
+MN,Carver,,TRUE
+MN,Cass,,TRUE
+MN,Chippewa,,TRUE
+MN,Chisago,,TRUE
+MN,Clay,,TRUE
+MN,Clearwater,,TRUE
+MN,Cook,,TRUE
+MN,Cottonwood,,TRUE
+MN,Crow Wing,,TRUE
+MN,Dakota,,TRUE
+MN,Dodge,,TRUE
+MN,Douglas,,TRUE
+MN,Faribault,,TRUE
+MN,Fillmore,,TRUE
+MN,Freeborn,,TRUE
+MN,Goodhue,,TRUE
+MN,Grant,,TRUE
+MN,Hennepin,,TRUE
+MN,Houston,,TRUE
+MN,Hubbard,,TRUE
+MN,Isanti,,TRUE
+MN,Itasca,,TRUE
+MN,Jackson,,TRUE
+MN,Kanabec,,TRUE
+MN,Kandiyohi,,TRUE
+MN,Kittson,,TRUE
+MN,Koochiching,,TRUE
+MN,Lac qui Parle,,TRUE
+MN,Lake,,TRUE
+MN,Lake of the Woods,,TRUE
+MN,Le Sueur,,TRUE
+MN,Lincoln,,TRUE
+MN,Lyon,,TRUE
+MN,McLeod,,TRUE
+MN,Mahnomen,,TRUE
+MN,Marshall,,TRUE
+MN,Martin,,TRUE
+MN,Meeker,,TRUE
+MN,Mille Lacs,,TRUE
+MN,Morrison,,TRUE
+MN,Mower,,TRUE
+MN,Murray,,TRUE
+MN,Nicollet,,TRUE
+MN,Nobles,,TRUE
+MN,Norman,,TRUE
+MN,Olmsted,,TRUE
+MN,Otter Tail,,TRUE
+MN,Pennington,,TRUE
+MN,Pine,,TRUE
+MN,Pipestone,,TRUE
+MN,Polk,,TRUE
+MN,Pope,,TRUE
+MN,Ramsey,,TRUE
+MN,Red Lake,,TRUE
+MN,Redwood,,TRUE
+MN,Renville,,TRUE
+MN,Rice,,TRUE
+MN,Rock,,TRUE
+MN,Roseau,,TRUE
+MN,St. Louis,,TRUE
+MN,Scott,,TRUE
+MN,Sherburne,,TRUE
+MN,Sibley,,TRUE
+MN,Stearns,,TRUE
+MN,Steele,,TRUE
+MN,Stevens,,TRUE
+MN,Swift,,TRUE
+MN,Todd,,TRUE
+MN,Traverse,,TRUE
+MN,Wabasha,,TRUE
+MN,Wadena,,TRUE
+MN,Waseca,,TRUE
+MN,Washington,,TRUE
+MN,Watonwan,,TRUE
+MN,Wilkin,,TRUE
+MN,Winona,,TRUE
+MN,Wright,,TRUE
+MN,Yellow Medicine,,TRUE
+MS,Adams,,TRUE
+MS,Alcorn,,TRUE
+MS,Amite,,TRUE
+MS,Attala,,TRUE
+MS,Benton,,TRUE
+MS,Bolivar,,TRUE
+MS,Calhoun,,TRUE
+MS,Carroll,,TRUE
+MS,Chickasaw,,TRUE
+MS,Choctaw,,TRUE
+MS,Claiborne,,TRUE
+MS,Clarke,,TRUE
+MS,Clay,,TRUE
+MS,Coahoma,,TRUE
+MS,Copiah,,TRUE
+MS,Covington,,TRUE
+MS,DeSoto,,TRUE
+MS,Forrest,,TRUE
+MS,Franklin,,TRUE
+MS,George,,TRUE
+MS,Greene,,TRUE
+MS,Grenada,,TRUE
+MS,Hancock,,TRUE
+MS,Harrison,,TRUE
+MS,Hinds,,TRUE
+MS,Holmes,,TRUE
+MS,Humphreys,,TRUE
+MS,Issaquena,,TRUE
+MS,Itawamba,,TRUE
+MS,Jackson,,TRUE
+MS,Jasper,,TRUE
+MS,Jefferson,,TRUE
+MS,Jefferson Davis,,TRUE
+MS,Jones,,TRUE
+MS,Kemper,,TRUE
+MS,Lafayette,,TRUE
+MS,Lamar,,TRUE
+MS,Lauderdale,,TRUE
+MS,Lawrence,,TRUE
+MS,Leake,,TRUE
+MS,Lee,,TRUE
+MS,Leflore,,TRUE
+MS,Lincoln,,TRUE
+MS,Lowndes,,TRUE
+MS,Madison,,TRUE
+MS,Marion,,TRUE
+MS,Marshall,,TRUE
+MS,Monroe,,TRUE
+MS,Montgomery,,TRUE
+MS,Neshoba,,TRUE
+MS,Newton,,TRUE
+MS,Noxubee,,TRUE
+MS,Oktibbeha,,TRUE
+MS,Panola,,TRUE
+MS,Pearl River,,TRUE
+MS,Perry,,TRUE
+MS,Pike,,TRUE
+MS,Pontotoc,,TRUE
+MS,Prentiss,,TRUE
+MS,Quitman,,TRUE
+MS,Rankin,,TRUE
+MS,Scott,,TRUE
+MS,Sharkey,,TRUE
+MS,Simpson,,TRUE
+MS,Smith,,TRUE
+MS,Stone,,TRUE
+MS,Sunflower,,TRUE
+MS,Tallahatchie,,TRUE
+MS,Tate,,TRUE
+MS,Tippah,,TRUE
+MS,Tishomingo,,TRUE
+MS,Tunica,,TRUE
+MS,Union,,TRUE
+MS,Walthall,,TRUE
+MS,Warren,,TRUE
+MS,Washington,,TRUE
+MS,Wayne,,TRUE
+MS,Webster,,TRUE
+MS,Wilkinson,,TRUE
+MS,Winston,,TRUE
+MS,Yalobusha,,TRUE
+MS,Yazoo,,TRUE
+MO,Adair,,TRUE
+MO,Andrew,,TRUE
+MO,Atchison,,TRUE
+MO,Audrain,,TRUE
+MO,Barry,,TRUE
+MO,Barton,,TRUE
+MO,Bates,,TRUE
+MO,Benton,,TRUE
+MO,Bollinger,,TRUE
+MO,Boone,,TRUE
+MO,Buchanan,,TRUE
+MO,Butler,,TRUE
+MO,Caldwell,,TRUE
+MO,Callaway,,TRUE
+MO,Camden,,TRUE
+MO,Cape Girardeau,,TRUE
+MO,Carroll,,TRUE
+MO,Carter,,TRUE
+MO,Cass,,TRUE
+MO,Cedar,,TRUE
+MO,Chariton,,TRUE
+MO,Christian,,TRUE
+MO,Clark,,TRUE
+MO,Clay,,TRUE
+MO,Clinton,,TRUE
+MO,Cole,,TRUE
+MO,Cooper,,TRUE
+MO,Crawford,,TRUE
+MO,Dade,,TRUE
+MO,Dallas,,TRUE
+MO,Daviess,,TRUE
+MO,DeKalb,,TRUE
+MO,Dent,,TRUE
+MO,Douglas,,TRUE
+MO,Dunklin,,TRUE
+MO,Franklin,,TRUE
+MO,Gasconade,,TRUE
+MO,Gentry,,TRUE
+MO,Greene,,TRUE
+MO,Grundy,,TRUE
+MO,Harrison,,TRUE
+MO,Henry,,TRUE
+MO,Hickory,,TRUE
+MO,Holt,,TRUE
+MO,Howard,,TRUE
+MO,Howell,,TRUE
+MO,Iron,,TRUE
+MO,Jackson,,TRUE
+MO,Jasper,,TRUE
+MO,Jefferson,,TRUE
+MO,Johnson,,TRUE
+MO,Knox,,TRUE
+MO,Laclede,,TRUE
+MO,Lafayette,,TRUE
+MO,Lawrence,,TRUE
+MO,Lewis,,TRUE
+MO,Lincoln,,TRUE
+MO,Linn,,TRUE
+MO,Livingston,,TRUE
+MO,McDonald,,TRUE
+MO,Macon,,TRUE
+MO,Madison,,TRUE
+MO,Maries,,TRUE
+MO,Marion,,TRUE
+MO,Mercer,,TRUE
+MO,Miller,,TRUE
+MO,Mississippi,,TRUE
+MO,Moniteau,,TRUE
+MO,Monroe,,TRUE
+MO,Montgomery,,TRUE
+MO,Morgan,,TRUE
+MO,New Madrid,,TRUE
+MO,Newton,,TRUE
+MO,Nodaway,,TRUE
+MO,Oregon,,TRUE
+MO,Osage,,TRUE
+MO,Ozark,,TRUE
+MO,Pemiscot,,TRUE
+MO,Perry,,TRUE
+MO,Pettis,,TRUE
+MO,Phelps,,TRUE
+MO,Pike,,TRUE
+MO,Platte,,TRUE
+MO,Polk,,TRUE
+MO,Pulaski,,TRUE
+MO,Putnam,,TRUE
+MO,Ralls,,TRUE
+MO,Randolph,,TRUE
+MO,Ray,,TRUE
+MO,Reynolds,,TRUE
+MO,Ripley,,TRUE
+MO,St. Charles,,TRUE
+MO,St. Clair,,TRUE
+MO,Ste. Genevieve,,TRUE
+MO,St. Francois,,TRUE
+MO,St. Louis,,TRUE
+MO,Saline,,TRUE
+MO,Schuyler,,TRUE
+MO,Scotland,,TRUE
+MO,Scott,,TRUE
+MO,Shannon,,TRUE
+MO,Shelby,,TRUE
+MO,Stoddard,,TRUE
+MO,Stone,,TRUE
+MO,Sullivan,,TRUE
+MO,Taney,,TRUE
+MO,Texas,,TRUE
+MO,Vernon,,TRUE
+MO,Warren,,TRUE
+MO,Washington,,TRUE
+MO,Wayne,,TRUE
+MO,Webster,,TRUE
+MO,Worth,,TRUE
+MO,Wright,,TRUE
+MO,"St. Louis, City of",,TRUE
+MT,Beaverhead,,TRUE
+MT,Big Horn,,TRUE
+MT,Blaine,,TRUE
+MT,Broadwater,,TRUE
+MT,Carbon,,TRUE
+MT,Carter,,TRUE
+MT,Cascade,,TRUE
+MT,Chouteau,,TRUE
+MT,Custer,,TRUE
+MT,Daniels,,TRUE
+MT,Dawson,,TRUE
+MT,Deer Lodge,,TRUE
+MT,Fallon,,TRUE
+MT,Fergus,,TRUE
+MT,Flathead,,TRUE
+MT,Gallatin,,TRUE
+MT,Garfield,,TRUE
+MT,Glacier,,TRUE
+MT,Golden Valley,,TRUE
+MT,Granite,,TRUE
+MT,Hill,,TRUE
+MT,Jefferson,,TRUE
+MT,Judith Basin,,TRUE
+MT,Lake,,TRUE
+MT,Lewis and Clark,,TRUE
+MT,Liberty,,TRUE
+MT,Lincoln,,TRUE
+MT,McCone,,TRUE
+MT,Madison,,TRUE
+MT,Meagher,,TRUE
+MT,Mineral,,TRUE
+MT,Missoula,,TRUE
+MT,Musselshell,,TRUE
+MT,Park,,TRUE
+MT,Petroleum,,TRUE
+MT,Phillips,,TRUE
+MT,Pondera,,TRUE
+MT,Powder River,,TRUE
+MT,Powell,,TRUE
+MT,Prairie,,TRUE
+MT,Ravalli,,TRUE
+MT,Richland,,TRUE
+MT,Roosevelt,,TRUE
+MT,Rosebud,,TRUE
+MT,Sanders,,TRUE
+MT,Sheridan,,TRUE
+MT,Silver Bow,,TRUE
+MT,Stillwater,,TRUE
+MT,Sweet Grass,,TRUE
+MT,Teton,,TRUE
+MT,Toole,,TRUE
+MT,Treasure,,TRUE
+MT,Valley,,TRUE
+MT,Wheatland,,TRUE
+MT,Wibaux,,TRUE
+MT,Yellowstone,,TRUE
+NE,Adams,,TRUE
+NE,Antelope,,TRUE
+NE,Arthur,,TRUE
+NE,Banner,,TRUE
+NE,Blaine,,TRUE
+NE,Boone,,TRUE
+NE,Box Butte,,TRUE
+NE,Boyd,,TRUE
+NE,Brown,,TRUE
+NE,Buffalo,,TRUE
+NE,Burt,,TRUE
+NE,Butler,,TRUE
+NE,Cass,,TRUE
+NE,Cedar,,TRUE
+NE,Chase,,TRUE
+NE,Cherry,,TRUE
+NE,Cheyenne,,TRUE
+NE,Clay,,TRUE
+NE,Colfax,,TRUE
+NE,Cuming,,TRUE
+NE,Custer,,TRUE
+NE,Dakota,,TRUE
+NE,Dawes,,TRUE
+NE,Dawson,,TRUE
+NE,Deuel,,TRUE
+NE,Dixon,,TRUE
+NE,Dodge,,TRUE
+NE,Douglas,,TRUE
+NE,Dundy,,TRUE
+NE,Fillmore,,TRUE
+NE,Franklin,,TRUE
+NE,Frontier,,TRUE
+NE,Furnas,,TRUE
+NE,Gage,,TRUE
+NE,Garden,,TRUE
+NE,Garfield,,TRUE
+NE,Gosper,,TRUE
+NE,Grant,,TRUE
+NE,Greeley,,TRUE
+NE,Hall,,TRUE
+NE,Hamilton,,TRUE
+NE,Harlan,,TRUE
+NE,Hayes,,TRUE
+NE,Hitchcock,,TRUE
+NE,Holt,,TRUE
+NE,Hooker,,TRUE
+NE,Howard,,TRUE
+NE,Jefferson,,TRUE
+NE,Johnson,,TRUE
+NE,Kearney,,TRUE
+NE,Keith,,TRUE
+NE,Keya Paha,,TRUE
+NE,Kimball,,TRUE
+NE,Knox,,TRUE
+NE,Lancaster,,TRUE
+NE,Lincoln,,TRUE
+NE,Logan,,TRUE
+NE,Loup,,TRUE
+NE,McPherson,,TRUE
+NE,Madison,,TRUE
+NE,Merrick,,TRUE
+NE,Morrill,,TRUE
+NE,Nance,,TRUE
+NE,Nemaha,,TRUE
+NE,Nuckolls,,TRUE
+NE,Otoe,,TRUE
+NE,Pawnee,,TRUE
+NE,Perkins,,TRUE
+NE,Phelps,,TRUE
+NE,Pierce,,TRUE
+NE,Platte,,TRUE
+NE,Polk,,TRUE
+NE,Red Willow,,TRUE
+NE,Richardson,,TRUE
+NE,Rock,,TRUE
+NE,Saline,,TRUE
+NE,Sarpy,,TRUE
+NE,Saunders,,TRUE
+NE,Scotts Bluff,,TRUE
+NE,Seward,,TRUE
+NE,Sheridan,,TRUE
+NE,Sherman,,TRUE
+NE,Sioux,,TRUE
+NE,Stanton,,TRUE
+NE,Thayer,,TRUE
+NE,Thomas,,TRUE
+NE,Thurston,,TRUE
+NE,Valley,,TRUE
+NE,Washington,,TRUE
+NE,Wayne,,TRUE
+NE,Webster,,TRUE
+NE,Wheeler,,TRUE
+NE,York,,TRUE
+NV,Churchill,,TRUE
+NV,Clark,,TRUE
+NV,Douglas,,TRUE
+NV,Elko,,TRUE
+NV,Esmeralda,,TRUE
+NV,Eureka,,TRUE
+NV,Humboldt,,TRUE
+NV,Lander,,TRUE
+NV,Lincoln,,TRUE
+NV,Lyon,,TRUE
+NV,Mineral,,TRUE
+NV,Nye,,TRUE
+NV,Pershing,,TRUE
+NV,Storey,,TRUE
+NV,Washoe,,TRUE
+NV,White Pine,,TRUE
+NV,"Carson City, Consolidated Municipality of",,TRUE
+NH,Belknap,,TRUE
+NH,Carroll,,TRUE
+NH,Cheshire,,TRUE
+NH,Coos,,TRUE
+NH,Grafton,,TRUE
+NH,Hillsborough,,TRUE
+NH,Merrimack,,TRUE
+NH,Rockingham,,TRUE
+NH,Strafford,,TRUE
+NH,Sullivan,,TRUE
+NJ,Atlantic,,TRUE
+NJ,Bergen,,TRUE
+NJ,Burlington,,TRUE
+NJ,Camden,,TRUE
+NJ,Cape May,,TRUE
+NJ,Cumberland,,TRUE
+NJ,Essex,,TRUE
+NJ,Gloucester,,TRUE
+NJ,Hudson,,TRUE
+NJ,Hunterdon,,TRUE
+NJ,Mercer,,TRUE
+NJ,Middlesex,,TRUE
+NJ,Monmouth,,TRUE
+NJ,Morris,,TRUE
+NJ,Ocean,,TRUE
+NJ,Passaic,,TRUE
+NJ,Salem,,TRUE
+NJ,Somerset,,TRUE
+NJ,Sussex,,TRUE
+NJ,Union,,TRUE
+NJ,Warren,,TRUE
+NM,Bernalillo,,TRUE
+NM,Catron,,TRUE
+NM,Chaves,,TRUE
+NM,Cibola,,TRUE
+NM,Colfax,,TRUE
+NM,Curry,,TRUE
+NM,De Baca,,TRUE
+NM,Doña Ana,,TRUE
+NM,Eddy,,TRUE
+NM,Grant,,TRUE
+NM,Guadalupe,,TRUE
+NM,Harding,,TRUE
+NM,Hidalgo,,TRUE
+NM,Lea,,TRUE
+NM,Lincoln,,TRUE
+NM,Los Alamos,,TRUE
+NM,Luna,,TRUE
+NM,McKinley,,TRUE
+NM,Mora,,TRUE
+NM,Otero,,TRUE
+NM,Quay,,TRUE
+NM,Rio Arriba,,TRUE
+NM,Roosevelt,,TRUE
+NM,Sandoval,,TRUE
+NM,San Juan,,TRUE
+NM,San Miguel,,TRUE
+NM,Santa Fe,,TRUE
+NM,Sierra,,TRUE
+NM,Socorro,,TRUE
+NM,Taos,,TRUE
+NM,Torrance,,TRUE
+NM,Union,,TRUE
+NM,Valencia,,TRUE
+NY,Albany,,TRUE
+NY,Allegany,,TRUE
+NY,Bronx,,TRUE
+NY,Broome,,TRUE
+NY,Cattaraugus,,TRUE
+NY,Cayuga,,TRUE
+NY,Chautauqua,,TRUE
+NY,Chemung,,TRUE
+NY,Chenango,,TRUE
+NY,Clinton,,TRUE
+NY,Columbia,,TRUE
+NY,Cortland,,TRUE
+NY,Delaware,,TRUE
+NY,Dutchess,,TRUE
+NY,Erie,,TRUE
+NY,Essex,,TRUE
+NY,Franklin,,TRUE
+NY,Fulton,,TRUE
+NY,Genesee,,TRUE
+NY,Greene,,TRUE
+NY,Hamilton,,TRUE
+NY,Herkimer,,TRUE
+NY,Jefferson,,TRUE
+NY,Kings,,TRUE
+NY,Lewis,,TRUE
+NY,Livingston,,TRUE
+NY,Madison,,TRUE
+NY,Monroe,,TRUE
+NY,Montgomery,,TRUE
+NY,Nassau,,TRUE
+NY,New York,,TRUE
+NY,Niagara,,TRUE
+NY,Oneida,,TRUE
+NY,Onondaga,,TRUE
+NY,Ontario,,TRUE
+NY,Orange,,TRUE
+NY,Orleans,,TRUE
+NY,Oswego,,TRUE
+NY,Otsego,,TRUE
+NY,Putnam,,TRUE
+NY,Queens,,TRUE
+NY,Rensselaer,,TRUE
+NY,Richmond,,TRUE
+NY,Rockland,,TRUE
+NY,St. Lawrence,,TRUE
+NY,Saratoga,,TRUE
+NY,Schenectady,,TRUE
+NY,Schoharie,,TRUE
+NY,Schuyler,,TRUE
+NY,Seneca,,TRUE
+NY,Steuben,,TRUE
+NY,Suffolk,,TRUE
+NY,Sullivan,,TRUE
+NY,Tioga,,TRUE
+NY,Tompkins,,TRUE
+NY,Ulster,,TRUE
+NY,Warren,,TRUE
+NY,Washington,,TRUE
+NY,Wayne,,TRUE
+NY,Westchester,,TRUE
+NY,Wyoming,,TRUE
+NY,Yates,,TRUE
+NC,Alamance,,TRUE
+NC,Alexander,,TRUE
+NC,Alleghany,,TRUE
+NC,Anson,,TRUE
+NC,Ashe,,TRUE
+NC,Avery,,TRUE
+NC,Beaufort,,TRUE
+NC,Bertie,,TRUE
+NC,Bladen,,TRUE
+NC,Brunswick,,TRUE
+NC,Buncombe,,TRUE
+NC,Burke,,TRUE
+NC,Cabarrus,,TRUE
+NC,Caldwell,,TRUE
+NC,Camden,,TRUE
+NC,Carteret,,TRUE
+NC,Caswell,,TRUE
+NC,Catawba,,TRUE
+NC,Chatham,,TRUE
+NC,Cherokee,,TRUE
+NC,Chowan,,TRUE
+NC,Clay,,TRUE
+NC,Cleveland,,TRUE
+NC,Columbus,,TRUE
+NC,Craven,,TRUE
+NC,Cumberland,,TRUE
+NC,Currituck,,TRUE
+NC,Dare,,TRUE
+NC,Davidson,,TRUE
+NC,Davie,,TRUE
+NC,Duplin,,TRUE
+NC,Durham,,TRUE
+NC,Edgecombe,,TRUE
+NC,Forsyth,,TRUE
+NC,Franklin,,TRUE
+NC,Gaston,,TRUE
+NC,Gates,,TRUE
+NC,Graham,,TRUE
+NC,Granville,,TRUE
+NC,Greene,,TRUE
+NC,Guilford,,TRUE
+NC,Halifax,,TRUE
+NC,Harnett,,TRUE
+NC,Haywood,,TRUE
+NC,Henderson,,TRUE
+NC,Hertford,,TRUE
+NC,Hoke,,TRUE
+NC,Hyde,,TRUE
+NC,Iredell,,TRUE
+NC,Jackson,,TRUE
+NC,Johnston,,TRUE
+NC,Jones,,TRUE
+NC,Lee,,TRUE
+NC,Lenoir,,TRUE
+NC,Lincoln,,TRUE
+NC,McDowell,,TRUE
+NC,Macon,,TRUE
+NC,Madison,,TRUE
+NC,Martin,,TRUE
+NC,Mecklenburg,,TRUE
+NC,Mitchell,,TRUE
+NC,Montgomery,,TRUE
+NC,Moore,,TRUE
+NC,Nash,,TRUE
+NC,New Hanover,,TRUE
+NC,Northampton,,TRUE
+NC,Onslow,,TRUE
+NC,Orange,,TRUE
+NC,Pamlico,,TRUE
+NC,Pasquotank,,TRUE
+NC,Pender,,TRUE
+NC,Perquimans,,TRUE
+NC,Person,,TRUE
+NC,Pitt,,TRUE
+NC,Polk,,TRUE
+NC,Randolph,,TRUE
+NC,Richmond,,TRUE
+NC,Robeson,,TRUE
+NC,Rockingham,,TRUE
+NC,Rowan,,TRUE
+NC,Rutherford,,TRUE
+NC,Sampson,,TRUE
+NC,Scotland,,TRUE
+NC,Stanly,,TRUE
+NC,Stokes,,TRUE
+NC,Surry,,TRUE
+NC,Swain,,TRUE
+NC,Transylvania,,TRUE
+NC,Tyrrell,,TRUE
+NC,Union,,TRUE
+NC,Vance,,TRUE
+NC,Wake,,TRUE
+NC,Warren,,TRUE
+NC,Washington,,TRUE
+NC,Watauga,,TRUE
+NC,Wayne,,TRUE
+NC,Wilkes,,TRUE
+NC,Wilson,,TRUE
+NC,Yadkin,,TRUE
+NC,Yancey,,TRUE
+ND,Adams,,TRUE
+ND,Barnes,,TRUE
+ND,Benson,,TRUE
+ND,Billings,,TRUE
+ND,Bottineau,,TRUE
+ND,Bowman,,TRUE
+ND,Burke,,TRUE
+ND,Burleigh,,TRUE
+ND,Cass,,TRUE
+ND,Cavalier,,TRUE
+ND,Dickey,,TRUE
+ND,Divide,,TRUE
+ND,Dunn,,TRUE
+ND,Eddy,,TRUE
+ND,Emmons,,TRUE
+ND,Foster,,TRUE
+ND,Golden Valley,,TRUE
+ND,Grand Forks,,TRUE
+ND,Grant,,TRUE
+ND,Griggs,,TRUE
+ND,Hettinger,,TRUE
+ND,Kidder,,TRUE
+ND,LaMoure,,TRUE
+ND,Logan,,TRUE
+ND,McHenry,,TRUE
+ND,McIntosh,,TRUE
+ND,McKenzie,,TRUE
+ND,McLean,,TRUE
+ND,Mercer,,TRUE
+ND,Morton,,TRUE
+ND,Mountrail,,TRUE
+ND,Nelson,,TRUE
+ND,Oliver,,TRUE
+ND,Pembina,,TRUE
+ND,Pierce,,TRUE
+ND,Ramsey,,TRUE
+ND,Ransom,,TRUE
+ND,Renville,,TRUE
+ND,Richland,,TRUE
+ND,Rolette,,TRUE
+ND,Sargent,,TRUE
+ND,Sheridan,,TRUE
+ND,Sioux,,TRUE
+ND,Slope,,TRUE
+ND,Stark,,TRUE
+ND,Steele,,TRUE
+ND,Stutsman,,TRUE
+ND,Towner,,TRUE
+ND,Traill,,TRUE
+ND,Walsh,,TRUE
+ND,Ward,,TRUE
+ND,Wells,,TRUE
+ND,Williams,,TRUE
+NA,Northern Islands Municipality,,TRUE
+NA,Rota Municipality,,TRUE
+NA,Saipan Municipality,,TRUE
+NA,Tinian Municipality,,TRUE
+OH,Adams,,TRUE
+OH,Allen,,TRUE
+OH,Ashland,,TRUE
+OH,Ashtabula,,TRUE
+OH,Athens,,TRUE
+OH,Auglaize,,TRUE
+OH,Belmont,,TRUE
+OH,Brown,,TRUE
+OH,Butler,,TRUE
+OH,Carroll,,TRUE
+OH,Champaign,,TRUE
+OH,Clark,,TRUE
+OH,Clermont,,TRUE
+OH,Clinton,,TRUE
+OH,Columbiana,,TRUE
+OH,Coshocton,,TRUE
+OH,Crawford,,TRUE
+OH,Cuyahoga,,TRUE
+OH,Darke,,TRUE
+OH,Defiance,,TRUE
+OH,Delaware,,TRUE
+OH,Erie,,TRUE
+OH,Fairfield,,TRUE
+OH,Fayette,,TRUE
+OH,Franklin,,TRUE
+OH,Fulton,,TRUE
+OH,Gallia,,TRUE
+OH,Geauga,,TRUE
+OH,Greene,,TRUE
+OH,Guernsey,,TRUE
+OH,Hamilton,,TRUE
+OH,Hancock,,TRUE
+OH,Hardin,,TRUE
+OH,Harrison,,TRUE
+OH,Henry,,TRUE
+OH,Highland,,TRUE
+OH,Hocking,,TRUE
+OH,Holmes,,TRUE
+OH,Huron,,TRUE
+OH,Jackson,,TRUE
+OH,Jefferson,,TRUE
+OH,Knox,,TRUE
+OH,Lake,,TRUE
+OH,Lawrence,,TRUE
+OH,Licking,,TRUE
+OH,Logan,,TRUE
+OH,Lorain,,TRUE
+OH,Lucas,,TRUE
+OH,Madison,,TRUE
+OH,Mahoning,,TRUE
+OH,Marion,,TRUE
+OH,Medina,,TRUE
+OH,Meigs,,TRUE
+OH,Mercer,,TRUE
+OH,Miami,,TRUE
+OH,Monroe,,TRUE
+OH,Montgomery,,TRUE
+OH,Morgan,,TRUE
+OH,Morrow,,TRUE
+OH,Muskingum,,TRUE
+OH,Noble,,TRUE
+OH,Ottawa,,TRUE
+OH,Paulding,,TRUE
+OH,Perry,,TRUE
+OH,Pickaway,,TRUE
+OH,Pike,,TRUE
+OH,Portage,,TRUE
+OH,Preble,,TRUE
+OH,Putnam,,TRUE
+OH,Richland,,TRUE
+OH,Ross,,TRUE
+OH,Sandusky,,TRUE
+OH,Scioto,,TRUE
+OH,Seneca,,TRUE
+OH,Shelby,,TRUE
+OH,Stark,,TRUE
+OH,Summit,,TRUE
+OH,Trumbull,,TRUE
+OH,Tuscarawas,,TRUE
+OH,Union,,TRUE
+OH,Van Wert,,TRUE
+OH,Vinton,,TRUE
+OH,Warren,,TRUE
+OH,Washington,,TRUE
+OH,Wayne,,TRUE
+OH,Williams,,TRUE
+OH,Wood,,TRUE
+OH,Wyandot,,TRUE
+OK,Adair,,TRUE
+OK,Alfalfa,,TRUE
+OK,Atoka,,TRUE
+OK,Beaver,,TRUE
+OK,Beckham,,TRUE
+OK,Blaine,,TRUE
+OK,Bryan,,TRUE
+OK,Caddo,,TRUE
+OK,Canadian,,TRUE
+OK,Carter,,TRUE
+OK,Cherokee,,TRUE
+OK,Choctaw,,TRUE
+OK,Cimarron,,TRUE
+OK,Cleveland,,TRUE
+OK,Coal,,TRUE
+OK,Comanche,,TRUE
+OK,Cotton,,TRUE
+OK,Craig,,TRUE
+OK,Creek,,TRUE
+OK,Custer,,TRUE
+OK,Delaware,,TRUE
+OK,Dewey,,TRUE
+OK,Ellis,,TRUE
+OK,Garfield,,TRUE
+OK,Garvin,,TRUE
+OK,Grady,,TRUE
+OK,Grant,,TRUE
+OK,Greer,,TRUE
+OK,Harmon,,TRUE
+OK,Harper,,TRUE
+OK,Haskell,,TRUE
+OK,Hughes,,TRUE
+OK,Jackson,,TRUE
+OK,Jefferson,,TRUE
+OK,Johnston,,TRUE
+OK,Kay,,TRUE
+OK,Kingfisher,,TRUE
+OK,Kiowa,,TRUE
+OK,Latimer,,TRUE
+OK,Le Flore,,TRUE
+OK,Lincoln,,TRUE
+OK,Logan,,TRUE
+OK,Love,,TRUE
+OK,McClain,,TRUE
+OK,McCurtain,,TRUE
+OK,McIntosh,,TRUE
+OK,Major,,TRUE
+OK,Marshall,,TRUE
+OK,Mayes,,TRUE
+OK,Murray,,TRUE
+OK,Muskogee,,TRUE
+OK,Noble,,TRUE
+OK,Nowata,,TRUE
+OK,Okfuskee,,TRUE
+OK,Oklahoma,,TRUE
+OK,Okmulgee,,TRUE
+OK,Osage,,TRUE
+OK,Ottawa,,TRUE
+OK,Pawnee,,TRUE
+OK,Payne,,TRUE
+OK,Pittsburg,,TRUE
+OK,Pontotoc,,TRUE
+OK,Pottawatomie,,TRUE
+OK,Pushmataha,,TRUE
+OK,Roger Mills,,TRUE
+OK,Rogers,,TRUE
+OK,Seminole,,TRUE
+OK,Sequoyah,,TRUE
+OK,Stephens,,TRUE
+OK,Texas,,TRUE
+OK,Tillman,,TRUE
+OK,Tulsa,,TRUE
+OK,Wagoner,,TRUE
+OK,Washington,,TRUE
+OK,Washita,,TRUE
+OK,Woods,,TRUE
+OK,Woodward,,TRUE
+OR,Baker,,TRUE
+OR,Benton,,TRUE
+OR,Clackamas,,TRUE
+OR,Clatsop,,TRUE
+OR,Columbia,,TRUE
+OR,Coos,,TRUE
+OR,Crook,,TRUE
+OR,Curry,,TRUE
+OR,Deschutes,,TRUE
+OR,Douglas,,TRUE
+OR,Gilliam,,TRUE
+OR,Grant,,TRUE
+OR,Harney,,TRUE
+OR,Hood River,,TRUE
+OR,Jackson,,TRUE
+OR,Jefferson,,TRUE
+OR,Josephine,,TRUE
+OR,Klamath,,TRUE
+OR,Lake,,TRUE
+OR,Lane,,TRUE
+OR,Lincoln,,TRUE
+OR,Linn,,TRUE
+OR,Malheur,,TRUE
+OR,Marion,,TRUE
+OR,Morrow,,TRUE
+OR,Multnomah,,TRUE
+OR,Polk,,TRUE
+OR,Sherman,,TRUE
+OR,Tillamook,,TRUE
+OR,Umatilla,,TRUE
+OR,Union,,TRUE
+OR,Wallowa,,TRUE
+OR,Wasco,,TRUE
+OR,Washington,,TRUE
+OR,Wheeler,,TRUE
+OR,Yamhill,,TRUE
+PA,Adams,,TRUE
+PA,Allegheny,,TRUE
+PA,Armstrong,,TRUE
+PA,Beaver,,TRUE
+PA,Bedford,,TRUE
+PA,Berks,,TRUE
+PA,Blair,,TRUE
+PA,Bradford,,TRUE
+PA,Bucks,,TRUE
+PA,Butler,,TRUE
+PA,Cambria,,TRUE
+PA,Cameron,,TRUE
+PA,Carbon,,TRUE
+PA,Centre,,TRUE
+PA,Chester,,TRUE
+PA,Clarion,,TRUE
+PA,Clearfield,,TRUE
+PA,Clinton,,TRUE
+PA,Columbia,,TRUE
+PA,Crawford,,TRUE
+PA,Cumberland,,TRUE
+PA,Dauphin,,TRUE
+PA,Delaware,,TRUE
+PA,Elk,,TRUE
+PA,Erie,,TRUE
+PA,Fayette,,TRUE
+PA,Forest,,TRUE
+PA,Franklin,,TRUE
+PA,Fulton,,TRUE
+PA,Greene,,TRUE
+PA,Huntingdon,,TRUE
+PA,Indiana,,TRUE
+PA,Jefferson,,TRUE
+PA,Juniata,,TRUE
+PA,Lackawanna,,TRUE
+PA,Lancaster,,TRUE
+PA,Lawrence,,TRUE
+PA,Lebanon,,TRUE
+PA,Lehigh,,TRUE
+PA,Luzerne,,TRUE
+PA,Lycoming,,TRUE
+PA,McKean,,TRUE
+PA,Mercer,,TRUE
+PA,Mifflin,,TRUE
+PA,Monroe,,TRUE
+PA,Montgomery,,TRUE
+PA,Montour,,TRUE
+PA,Northampton,,TRUE
+PA,Northumberland,,TRUE
+PA,Perry,,TRUE
+PA,Philadelphia,,TRUE
+PA,Pike,,TRUE
+PA,Potter,,TRUE
+PA,Schuylkill,,TRUE
+PA,Snyder,,TRUE
+PA,Somerset,,TRUE
+PA,Sullivan,,TRUE
+PA,Susquehanna,,TRUE
+PA,Tioga,,TRUE
+PA,Union,,TRUE
+PA,Venango,,TRUE
+PA,Warren,,TRUE
+PA,Washington,,TRUE
+PA,Wayne,,TRUE
+PA,Westmoreland,,TRUE
+PA,Wyoming,,TRUE
+PA,York,,TRUE
+NA,Adjuntas Municipality,,TRUE
+NA,Aguada Municipality,,TRUE
+NA,Aguadilla Municipality,,TRUE
+NA,Aguas Buenas Municipality,,TRUE
+NA,Aibonito Municipality,,TRUE
+NA,Añasco Municipality,,TRUE
+NA,Arecibo Municipality,,TRUE
+NA,Arroyo Municipality,,TRUE
+NA,Barceloneta Municipality,,TRUE
+NA,Barranquitas Municipality,,TRUE
+NA,Bayamón Municipality,,TRUE
+NA,Cabo Rojo Municipality,,TRUE
+NA,Caguas Municipality,,TRUE
+NA,Camuy Municipality,,TRUE
+NA,Canóvanas Municipality,,TRUE
+NA,Carolina Municipality,,TRUE
+NA,Cataño Municipality,,TRUE
+NA,Cayey Municipality,,TRUE
+NA,Ceiba Municipality,,TRUE
+NA,Ciales Municipality,,TRUE
+NA,Cidra Municipality,,TRUE
+NA,Coamo Municipality,,TRUE
+NA,Comerío Municipality,,TRUE
+NA,Corozal Municipality,,TRUE
+NA,Culebra Municipality,,TRUE
+NA,Dorado Municipality,,TRUE
+NA,Fajardo Municipality,,TRUE
+NA,Florida Municipality,,TRUE
+NA,Guánica Municipality,,TRUE
+NA,Guayama Municipality,,TRUE
+NA,Guayanilla Municipality,,TRUE
+NA,Guaynabo Municipality,,TRUE
+NA,Gurabo Municipality,,TRUE
+NA,Hatillo Municipality,,TRUE
+NA,Hormigueros Municipality,,TRUE
+NA,Humacao Municipality,,TRUE
+NA,Isabela Municipality,,TRUE
+NA,Jayuya Municipality,,TRUE
+NA,Juana Díaz Municipality,,TRUE
+NA,Juncos Municipality,,TRUE
+NA,Lajas Municipality,,TRUE
+NA,Lares Municipality,,TRUE
+NA,Las Marías Municipality,,TRUE
+NA,Las Piedras Municipality,,TRUE
+NA,Loíza Municipality,,TRUE
+NA,Luquillo Municipality,,TRUE
+NA,Manatí Municipality,,TRUE
+NA,Maricao Municipality,,TRUE
+NA,Maunabo Municipality,,TRUE
+NA,Mayagüez Municipality,,TRUE
+NA,Moca Municipality,,TRUE
+NA,Morovis Municipality,,TRUE
+NA,Naguabo Municipality,,TRUE
+NA,Naranjito Municipality,,TRUE
+NA,Orocovis Municipality,,TRUE
+NA,Patillas Municipality,,TRUE
+NA,Peñuelas Municipality,,TRUE
+NA,Ponce Municipality,,TRUE
+NA,Quebradillas Municipality,,TRUE
+NA,Rincón Municipality,,TRUE
+NA,Río Grande Municipality,,TRUE
+NA,Sabana Grande Municipality,,TRUE
+NA,Salinas Municipality,,TRUE
+NA,San Germán Municipality,,TRUE
+NA,San Juan Municipality,,TRUE
+NA,San Lorenzo Municipality,,TRUE
+NA,San Sebastián Municipality,,TRUE
+NA,Santa Isabel Municipality,,TRUE
+NA,Toa Alta Municipality,,TRUE
+NA,Toa Baja Municipality,,TRUE
+NA,Trujillo Alto Municipality,,TRUE
+NA,Utuado Municipality,,TRUE
+NA,Vega Alta Municipality,,TRUE
+NA,Vega Baja Municipality,,TRUE
+NA,Vieques Municipality,,TRUE
+NA,Villalba Municipality,,TRUE
+NA,Yabucoa Municipality,,TRUE
+NA,Yauco Municipality,,TRUE
+RI,Bristol,,TRUE
+RI,Kent,,TRUE
+RI,Newport,,TRUE
+RI,Providence,,TRUE
+RI,Washington,,TRUE
+SC,Abbeville,,TRUE
+SC,Aiken,,TRUE
+SC,Allendale,,TRUE
+SC,Anderson,,TRUE
+SC,Bamberg,,TRUE
+SC,Barnwell,,TRUE
+SC,Beaufort,,TRUE
+SC,Berkeley,,TRUE
+SC,Calhoun,,TRUE
+SC,Charleston,,TRUE
+SC,Cherokee,,TRUE
+SC,Chester,,TRUE
+SC,Chesterfield,,TRUE
+SC,Clarendon,,TRUE
+SC,Colleton,,TRUE
+SC,Darlington,,TRUE
+SC,Dillon,,TRUE
+SC,Dorchester,,TRUE
+SC,Edgefield,,TRUE
+SC,Fairfield,,TRUE
+SC,Florence,,TRUE
+SC,Georgetown,,TRUE
+SC,Greenville,,TRUE
+SC,Greenwood,,TRUE
+SC,Hampton,,TRUE
+SC,Horry,,TRUE
+SC,Jasper,,TRUE
+SC,Kershaw,,TRUE
+SC,Lancaster,,TRUE
+SC,Laurens,,TRUE
+SC,Lee,,TRUE
+SC,Lexington,,TRUE
+SC,McCormick,,TRUE
+SC,Marion,,TRUE
+SC,Marlboro,,TRUE
+SC,Newberry,,TRUE
+SC,Oconee,,TRUE
+SC,Orangeburg,,TRUE
+SC,Pickens,,TRUE
+SC,Richland,,TRUE
+SC,Saluda,,TRUE
+SC,Spartanburg,,TRUE
+SC,Sumter,,TRUE
+SC,Union,,TRUE
+SC,Williamsburg,,TRUE
+SC,York,,TRUE
+SD,Aurora,,TRUE
+SD,Beadle,,TRUE
+SD,Bennett,,TRUE
+SD,Bon Homme,,TRUE
+SD,Brookings,,TRUE
+SD,Brown,,TRUE
+SD,Brule,,TRUE
+SD,Buffalo,,TRUE
+SD,Butte,,TRUE
+SD,Campbell,,TRUE
+SD,Charles Mix,,TRUE
+SD,Clark,,TRUE
+SD,Clay,,TRUE
+SD,Codington,,TRUE
+SD,Corson,,TRUE
+SD,Custer,,TRUE
+SD,Davison,,TRUE
+SD,Day,,TRUE
+SD,Deuel,,TRUE
+SD,Dewey,,TRUE
+SD,Douglas,,TRUE
+SD,Edmunds,,TRUE
+SD,Fall River,,TRUE
+SD,Faulk,,TRUE
+SD,Grant,,TRUE
+SD,Gregory,,TRUE
+SD,Haakon,,TRUE
+SD,Hamlin,,TRUE
+SD,Hand,,TRUE
+SD,Hanson,,TRUE
+SD,Harding,,TRUE
+SD,Hughes,,TRUE
+SD,Hutchinson,,TRUE
+SD,Hyde,,TRUE
+SD,Jackson,,TRUE
+SD,Jerauld,,TRUE
+SD,Jones,,TRUE
+SD,Kingsbury,,TRUE
+SD,Lake,,TRUE
+SD,Lawrence,,TRUE
+SD,Lincoln,,TRUE
+SD,Lyman,,TRUE
+SD,McCook,,TRUE
+SD,McPherson,,TRUE
+SD,Marshall,,TRUE
+SD,Meade,,TRUE
+SD,Mellette,,TRUE
+SD,Miner,,TRUE
+SD,Minnehaha,,TRUE
+SD,Moody,,TRUE
+SD,Oglala Lakota,,TRUE
+SD,Pennington,,TRUE
+SD,Perkins,,TRUE
+SD,Potter,,TRUE
+SD,Roberts,,TRUE
+SD,Sanborn,,TRUE
+SD,Spink,,TRUE
+SD,Stanley,,TRUE
+SD,Sully,,TRUE
+SD,Todd,,TRUE
+SD,Tripp,,TRUE
+SD,Turner,,TRUE
+SD,Union,,TRUE
+SD,Walworth,,TRUE
+SD,Yankton,,TRUE
+SD,Ziebach,,TRUE
+TN,Anderson,,TRUE
+TN,Bedford,,TRUE
+TN,Benton,,TRUE
+TN,Bledsoe,,TRUE
+TN,Blount,,TRUE
+TN,Bradley,,TRUE
+TN,Campbell,,TRUE
+TN,Cannon,,TRUE
+TN,Carroll,,TRUE
+TN,Carter,,TRUE
+TN,Cheatham,,TRUE
+TN,Chester,,TRUE
+TN,Claiborne,,TRUE
+TN,Clay,,TRUE
+TN,Cocke,,TRUE
+TN,Coffee,,TRUE
+TN,Crockett,,TRUE
+TN,Cumberland,,TRUE
+TN,Davidson,,TRUE
+TN,Decatur,,TRUE
+TN,DeKalb,,TRUE
+TN,Dickson,,TRUE
+TN,Dyer,,TRUE
+TN,Fayette,,TRUE
+TN,Fentress,,TRUE
+TN,Franklin,,TRUE
+TN,Gibson,,TRUE
+TN,Giles,,TRUE
+TN,Grainger,,TRUE
+TN,Greene,,TRUE
+TN,Grundy,,TRUE
+TN,Hamblen,,TRUE
+TN,Hamilton,,TRUE
+TN,Hancock,,TRUE
+TN,Hardeman,,TRUE
+TN,Hardin,,TRUE
+TN,Hawkins,,TRUE
+TN,Haywood,,TRUE
+TN,Henderson,,TRUE
+TN,Henry,,TRUE
+TN,Hickman,,TRUE
+TN,Houston,,TRUE
+TN,Humphreys,,TRUE
+TN,Jackson,,TRUE
+TN,Jefferson,,TRUE
+TN,Johnson,,TRUE
+TN,Knox,,TRUE
+TN,Lake,,TRUE
+TN,Lauderdale,,TRUE
+TN,Lawrence,,TRUE
+TN,Lewis,,TRUE
+TN,Lincoln,,TRUE
+TN,Loudon,,TRUE
+TN,McMinn,,TRUE
+TN,McNairy,,TRUE
+TN,Macon,,TRUE
+TN,Madison,,TRUE
+TN,Marion,,TRUE
+TN,Marshall,,TRUE
+TN,Maury,,TRUE
+TN,Meigs,,TRUE
+TN,Monroe,,TRUE
+TN,Montgomery,,TRUE
+TN,Moore,,TRUE
+TN,Morgan,,TRUE
+TN,Obion,,TRUE
+TN,Overton,,TRUE
+TN,Perry,,TRUE
+TN,Pickett,,TRUE
+TN,Polk,,TRUE
+TN,Putnam,,TRUE
+TN,Rhea,,TRUE
+TN,Roane,,TRUE
+TN,Robertson,,TRUE
+TN,Rutherford,,TRUE
+TN,Scott,,TRUE
+TN,Sequatchie,,TRUE
+TN,Sevier,,TRUE
+TN,Shelby,,TRUE
+TN,Smith,,TRUE
+TN,Stewart,,TRUE
+TN,Sullivan,,TRUE
+TN,Sumner,,TRUE
+TN,Tipton,,TRUE
+TN,Trousdale,,TRUE
+TN,Unicoi,,TRUE
+TN,Union,,TRUE
+TN,Van Buren,,TRUE
+TN,Warren,,TRUE
+TN,Washington,,TRUE
+TN,Wayne,,TRUE
+TN,Weakley,,TRUE
+TN,White,,TRUE
+TN,Williamson,,TRUE
+TN,Wilson,,TRUE
+TX,Anderson,,TRUE
+TX,Andrews,,TRUE
+TX,Angelina,,TRUE
+TX,Aransas,,TRUE
+TX,Archer,,TRUE
+TX,Armstrong,,TRUE
+TX,Atascosa,,TRUE
+TX,Austin,,TRUE
+TX,Bailey,,TRUE
+TX,Bandera,,TRUE
+TX,Bastrop,,TRUE
+TX,Baylor,,TRUE
+TX,Bee,,TRUE
+TX,Bell,,TRUE
+TX,Bexar,,TRUE
+TX,Blanco,,TRUE
+TX,Borden,,TRUE
+TX,Bosque,,TRUE
+TX,Bowie,,TRUE
+TX,Brazoria,,TRUE
+TX,Brazos,,TRUE
+TX,Brewster,,TRUE
+TX,Briscoe,,TRUE
+TX,Brooks,,TRUE
+TX,Brown,,TRUE
+TX,Burleson,,TRUE
+TX,Burnet,,TRUE
+TX,Caldwell,,TRUE
+TX,Calhoun,,TRUE
+TX,Callahan,,TRUE
+TX,Cameron,,TRUE
+TX,Camp,,TRUE
+TX,Carson,,TRUE
+TX,Cass,,TRUE
+TX,Castro,,TRUE
+TX,Chambers,,TRUE
+TX,Cherokee,,TRUE
+TX,Childress,,TRUE
+TX,Clay,,TRUE
+TX,Cochran,,TRUE
+TX,Coke,,TRUE
+TX,Coleman,,TRUE
+TX,Collin,,TRUE
+TX,Collingsworth,,TRUE
+TX,Colorado,,TRUE
+TX,Comal,,TRUE
+TX,Comanche,,TRUE
+TX,Concho,,TRUE
+TX,Cooke,,TRUE
+TX,Coryell,,TRUE
+TX,Cottle,,TRUE
+TX,Crane,,TRUE
+TX,Crockett,,TRUE
+TX,Crosby,,TRUE
+TX,Culberson,,TRUE
+TX,Dallam,,TRUE
+TX,Dallas,,TRUE
+TX,Dawson,,TRUE
+TX,Deaf Smith,,TRUE
+TX,Delta,,TRUE
+TX,Denton,,TRUE
+TX,DeWitt,,TRUE
+TX,Dickens,,TRUE
+TX,Dimmit,,TRUE
+TX,Donley,,TRUE
+TX,Duval,,TRUE
+TX,Eastland,,TRUE
+TX,Ector,,TRUE
+TX,Edwards,,TRUE
+TX,Ellis,,TRUE
+TX,El Paso,,TRUE
+TX,Erath,,TRUE
+TX,Falls,,TRUE
+TX,Fannin,,TRUE
+TX,Fayette,,TRUE
+TX,Fisher,,TRUE
+TX,Floyd,,TRUE
+TX,Foard,,TRUE
+TX,Fort Bend,,TRUE
+TX,Franklin,,TRUE
+TX,Freestone,,TRUE
+TX,Frio,,TRUE
+TX,Gaines,,TRUE
+TX,Galveston,,TRUE
+TX,Garza,,TRUE
+TX,Gillespie,,TRUE
+TX,Glasscock,,TRUE
+TX,Goliad,,TRUE
+TX,Gonzales,,TRUE
+TX,Gray,,TRUE
+TX,Grayson,,TRUE
+TX,Gregg,,TRUE
+TX,Grimes,,TRUE
+TX,Guadalupe,,TRUE
+TX,Hale,,TRUE
+TX,Hall,,TRUE
+TX,Hamilton,,TRUE
+TX,Hansford,,TRUE
+TX,Hardeman,,TRUE
+TX,Hardin,,TRUE
+TX,Harris,,TRUE
+TX,Harrison,,TRUE
+TX,Hartley,,TRUE
+TX,Haskell,,TRUE
+TX,Hays,,TRUE
+TX,Hemphill,,TRUE
+TX,Henderson,,TRUE
+TX,Hidalgo,,TRUE
+TX,Hill,,TRUE
+TX,Hockley,,TRUE
+TX,Hood,,TRUE
+TX,Hopkins,,TRUE
+TX,Houston,,TRUE
+TX,Howard,,TRUE
+TX,Hudspeth,,TRUE
+TX,Hunt,,TRUE
+TX,Hutchinson,,TRUE
+TX,Irion,,TRUE
+TX,Jack,,TRUE
+TX,Jackson,,TRUE
+TX,Jasper,,TRUE
+TX,Jeff Davis,,TRUE
+TX,Jefferson,,TRUE
+TX,Jim Hogg,,TRUE
+TX,Jim Wells,,TRUE
+TX,Johnson,,TRUE
+TX,Jones,,TRUE
+TX,Karnes,,TRUE
+TX,Kaufman,,TRUE
+TX,Kendall,,TRUE
+TX,Kenedy,,TRUE
+TX,Kent,,TRUE
+TX,Kerr,,TRUE
+TX,Kimble,,TRUE
+TX,King,,TRUE
+TX,Kinney,,TRUE
+TX,Kleberg,,TRUE
+TX,Knox,,TRUE
+TX,Lamar,,TRUE
+TX,Lamb,,TRUE
+TX,Lampasas,,TRUE
+TX,La Salle,,TRUE
+TX,Lavaca,,TRUE
+TX,Lee,,TRUE
+TX,Leon,,TRUE
+TX,Liberty,,TRUE
+TX,Limestone,,TRUE
+TX,Lipscomb,,TRUE
+TX,Live Oak,,TRUE
+TX,Llano,,TRUE
+TX,Loving,,TRUE
+TX,Lubbock,,TRUE
+TX,Lynn,,TRUE
+TX,McCulloch,,TRUE
+TX,McLennan,,TRUE
+TX,McMullen,,TRUE
+TX,Madison,,TRUE
+TX,Marion,,TRUE
+TX,Martin,,TRUE
+TX,Mason,,TRUE
+TX,Matagorda,,TRUE
+TX,Maverick,,TRUE
+TX,Medina,,TRUE
+TX,Menard,,TRUE
+TX,Midland,,TRUE
+TX,Milam,,TRUE
+TX,Mills,,TRUE
+TX,Mitchell,,TRUE
+TX,Montague,,TRUE
+TX,Montgomery,,TRUE
+TX,Moore,,TRUE
+TX,Morris,,TRUE
+TX,Motley,,TRUE
+TX,Nacogdoches,,TRUE
+TX,Navarro,,TRUE
+TX,Newton,,TRUE
+TX,Nolan,,TRUE
+TX,Nueces,,TRUE
+TX,Ochiltree,,TRUE
+TX,Oldham,,TRUE
+TX,Orange,,TRUE
+TX,Palo Pinto,,TRUE
+TX,Panola,,TRUE
+TX,Parker,,TRUE
+TX,Parmer,,TRUE
+TX,Pecos,,TRUE
+TX,Polk,,TRUE
+TX,Potter,,TRUE
+TX,Presidio,,TRUE
+TX,Rains,,TRUE
+TX,Randall,,TRUE
+TX,Reagan,,TRUE
+TX,Real,,TRUE
+TX,Red River,,TRUE
+TX,Reeves,,TRUE
+TX,Refugio,,TRUE
+TX,Roberts,,TRUE
+TX,Robertson,,TRUE
+TX,Rockwall,,TRUE
+TX,Runnels,,TRUE
+TX,Rusk,,TRUE
+TX,Sabine,,TRUE
+TX,San Augustine,,TRUE
+TX,San Jacinto,,TRUE
+TX,San Patricio,,TRUE
+TX,San Saba,,TRUE
+TX,Schleicher,,TRUE
+TX,Scurry,,TRUE
+TX,Shackelford,,TRUE
+TX,Shelby,,TRUE
+TX,Sherman,,TRUE
+TX,Smith,,TRUE
+TX,Somervell,,TRUE
+TX,Starr,,TRUE
+TX,Stephens,,TRUE
+TX,Sterling,,TRUE
+TX,Stonewall,,TRUE
+TX,Sutton,,TRUE
+TX,Swisher,,TRUE
+TX,Tarrant,,TRUE
+TX,Taylor,,TRUE
+TX,Terrell,,TRUE
+TX,Terry,,TRUE
+TX,Throckmorton,,TRUE
+TX,Titus,,TRUE
+TX,Tom Green,,TRUE
+TX,Travis,,TRUE
+TX,Trinity,,TRUE
+TX,Tyler,,TRUE
+TX,Upshur,,TRUE
+TX,Upton,,TRUE
+TX,Uvalde,,TRUE
+TX,Val Verde,,TRUE
+TX,Van Zandt,,TRUE
+TX,Victoria,,TRUE
+TX,Walker,,TRUE
+TX,Waller,,TRUE
+TX,Ward,,TRUE
+TX,Washington,,TRUE
+TX,Webb,,TRUE
+TX,Wharton,,TRUE
+TX,Wheeler,,TRUE
+TX,Wichita,,TRUE
+TX,Wilbarger,,TRUE
+TX,Willacy,,TRUE
+TX,Williamson,,TRUE
+TX,Wilson,,TRUE
+TX,Winkler,,TRUE
+TX,Wise,,TRUE
+TX,Wood,,TRUE
+TX,Yoakum,,TRUE
+TX,Young,,TRUE
+TX,Zapata,,TRUE
+TX,Zavala,,TRUE
+NA,Bajo Nuevo Bank,,TRUE
+NA,Baker Island,,TRUE
+NA,Howland Island,,TRUE
+NA,Jarvis Island,,TRUE
+NA,Johnston Atoll,,TRUE
+NA,Kingman Reef,,TRUE
+NA,Midway Islands,,TRUE
+NA,Navassa Island,,TRUE
+NA,Palmyra Atoll,,TRUE
+NA,Serranilla Bank,,TRUE
+NA,Wake Island,,TRUE
+UT,Beaver,,TRUE
+UT,Box Elder,,TRUE
+UT,Cache,,TRUE
+UT,Carbon,,TRUE
+UT,Daggett,,TRUE
+UT,Davis,,TRUE
+UT,Duchesne,,TRUE
+UT,Emery,,TRUE
+UT,Garfield,,TRUE
+UT,Grand,,TRUE
+UT,Iron,,TRUE
+UT,Juab,,TRUE
+UT,Kane,,TRUE
+UT,Millard,,TRUE
+UT,Morgan,,TRUE
+UT,Piute,,TRUE
+UT,Rich,,TRUE
+UT,Salt Lake,,TRUE
+UT,San Juan,,TRUE
+UT,Sanpete,,TRUE
+UT,Sevier,,TRUE
+UT,Summit,,TRUE
+UT,Tooele,,TRUE
+UT,Uintah,,TRUE
+UT,Utah,,TRUE
+UT,Wasatch,,TRUE
+UT,Washington,,TRUE
+UT,Wayne,,TRUE
+UT,Weber,,TRUE
+VT,Addison,,TRUE
+VT,Bennington,,TRUE
+VT,Caledonia,,TRUE
+VT,Chittenden,,TRUE
+VT,Essex,,TRUE
+VT,Franklin,,TRUE
+VT,Grand Isle,,TRUE
+VT,Lamoille,,TRUE
+VT,Orange,,TRUE
+VT,Orleans,,TRUE
+VT,Rutland,,TRUE
+VT,Washington,,TRUE
+VT,Windham,,TRUE
+VT,Windsor,,TRUE
+NA,Saint Croix Island,,TRUE
+NA,Saint John Island,,TRUE
+NA,Saint Thomas Island,,TRUE
+VA,Accomack,,TRUE
+VA,Albemarle,,TRUE
+VA,Alleghany,,TRUE
+VA,Amelia,,TRUE
+VA,Amherst,,TRUE
+VA,Appomattox,,TRUE
+VA,Arlington,,TRUE
+VA,Augusta,,TRUE
+VA,Bath,,TRUE
+VA,Bedford,,TRUE
+VA,Bland,,TRUE
+VA,Botetourt,,TRUE
+VA,Brunswick,,TRUE
+VA,Buchanan,,TRUE
+VA,Buckingham,,TRUE
+VA,Campbell,,TRUE
+VA,Caroline,,TRUE
+VA,Carroll,,TRUE
+VA,Charles City,,TRUE
+VA,Charlotte,,TRUE
+VA,Chesterfield,,TRUE
+VA,Clarke,,TRUE
+VA,Craig,,TRUE
+VA,Culpeper,,TRUE
+VA,Cumberland,,TRUE
+VA,Dickenson,,TRUE
+VA,Dinwiddie,,TRUE
+VA,Essex,,TRUE
+VA,Fairfax,,TRUE
+VA,Fauquier,,TRUE
+VA,Floyd,,TRUE
+VA,Fluvanna,,TRUE
+VA,Franklin,,TRUE
+VA,Frederick,,TRUE
+VA,Giles,,TRUE
+VA,Gloucester,,TRUE
+VA,Goochland,,TRUE
+VA,Grayson,,TRUE
+VA,Greene,,TRUE
+VA,Greensville,,TRUE
+VA,Halifax,,TRUE
+VA,Hanover,,TRUE
+VA,Henrico,,TRUE
+VA,Henry,,TRUE
+VA,Highland,,TRUE
+VA,Isle of Wight,,TRUE
+VA,James City,,TRUE
+VA,King and Queen,,TRUE
+VA,King George,,TRUE
+VA,King William,,TRUE
+VA,Lancaster,,TRUE
+VA,Lee,,TRUE
+VA,Loudoun,,TRUE
+VA,Louisa,,TRUE
+VA,Lunenburg,,TRUE
+VA,Madison,,TRUE
+VA,Mathews,,TRUE
+VA,Mecklenburg,,TRUE
+VA,Middlesex,,TRUE
+VA,Montgomery,,TRUE
+VA,Nelson,,TRUE
+VA,New Kent,,TRUE
+VA,Northampton,,TRUE
+VA,Northumberland,,TRUE
+VA,Nottoway,,TRUE
+VA,Orange,,TRUE
+VA,Page,,TRUE
+VA,Patrick,,TRUE
+VA,Pittsylvania,,TRUE
+VA,Powhatan,,TRUE
+VA,Prince Edward,,TRUE
+VA,Prince George,,TRUE
+VA,Prince William,,TRUE
+VA,Pulaski,,TRUE
+VA,Rappahannock,,TRUE
+VA,Richmond,,TRUE
+VA,Roanoke,,TRUE
+VA,Rockbridge,,TRUE
+VA,Rockingham,,TRUE
+VA,Russell,,TRUE
+VA,Scott,,TRUE
+VA,Shenandoah,,TRUE
+VA,Smyth,,TRUE
+VA,Southampton,,TRUE
+VA,Spotsylvania,,TRUE
+VA,Stafford,,TRUE
+VA,Surry,,TRUE
+VA,Sussex,,TRUE
+VA,Tazewell,,TRUE
+VA,Warren,,TRUE
+VA,Washington,,TRUE
+VA,Westmoreland,,TRUE
+VA,Wise,,TRUE
+VA,Wythe,,TRUE
+VA,York,,TRUE
+VA,"Alexandria, City of",,TRUE
+VA,"Bristol, City of",,TRUE
+VA,"Buena Vista, City of",,TRUE
+VA,"Charlottesville, City of",,TRUE
+VA,"Chesapeake, City of",,TRUE
+VA,"Colonial Heights, City of",,TRUE
+VA,"Covington, City of",,TRUE
+VA,"Danville, City of",,TRUE
+VA,"Emporia, City of",,TRUE
+VA,"Fairfax, City of",,TRUE
+VA,"Falls Church, City of",,TRUE
+VA,"Franklin, City of",,TRUE
+VA,"Fredericksburg, City of",,TRUE
+VA,"Galax, City of",,TRUE
+VA,"Hampton, City of",,TRUE
+VA,"Harrisonburg, City of",,TRUE
+VA,"Hopewell, City of",,TRUE
+VA,"Lexington, City of",,TRUE
+VA,"Lynchburg, City of",,TRUE
+VA,"Manassas, City of",,TRUE
+VA,"Manassas Park, City of",,TRUE
+VA,"Martinsville, City of",,TRUE
+VA,"Newport News, City of",,TRUE
+VA,"Norfolk, City of",,TRUE
+VA,"Norton, City of",,TRUE
+VA,"Petersburg, City of",,TRUE
+VA,"Poquoson, City of",,TRUE
+VA,"Portsmouth, City of",,TRUE
+VA,"Radford, City of",,TRUE
+VA,"Richmond, City of",,TRUE
+VA,"Roanoke, City of",,TRUE
+VA,"Salem, City of",,TRUE
+VA,"Staunton, City of",,TRUE
+VA,"Suffolk, City of",,TRUE
+VA,"Virginia Beach, City of",,TRUE
+VA,"Waynesboro, City of",,TRUE
+VA,"Williamsburg, City of",,TRUE
+VA,"Winchester, City of",,TRUE
+WA,Adams,,TRUE
+WA,Asotin,,TRUE
+WA,Benton,,TRUE
+WA,Chelan,,TRUE
+WA,Clallam,,TRUE
+WA,Clark,,TRUE
+WA,Columbia,,TRUE
+WA,Cowlitz,,TRUE
+WA,Douglas,,TRUE
+WA,Ferry,,TRUE
+WA,Franklin,,TRUE
+WA,Garfield,,TRUE
+WA,Grant,,TRUE
+WA,Grays Harbor,,TRUE
+WA,Island,,TRUE
+WA,Jefferson,,TRUE
+WA,King,,TRUE
+WA,Kitsap,,TRUE
+WA,Kittitas,,TRUE
+WA,Klickitat,,TRUE
+WA,Lewis,,TRUE
+WA,Lincoln,,TRUE
+WA,Mason,,TRUE
+WA,Okanogan,,TRUE
+WA,Pacific,,TRUE
+WA,Pend Oreille,,TRUE
+WA,Pierce,,TRUE
+WA,San Juan,,TRUE
+WA,Skagit,,TRUE
+WA,Skamania,,TRUE
+WA,Snohomish,,TRUE
+WA,Spokane,,TRUE
+WA,Stevens,,TRUE
+WA,Thurston,,TRUE
+WA,Wahkiakum,,TRUE
+WA,Walla Walla,,TRUE
+WA,Whatcom,,TRUE
+WA,Whitman,,TRUE
+WA,Yakima,,TRUE
+WV,Barbour,,TRUE
+WV,Berkeley,,TRUE
+WV,Boone,,TRUE
+WV,Braxton,,TRUE
+WV,Brooke,,TRUE
+WV,Cabell,,TRUE
+WV,Calhoun,,TRUE
+WV,Clay,,TRUE
+WV,Doddridge,,TRUE
+WV,Fayette,,TRUE
+WV,Gilmer,,TRUE
+WV,Grant,,TRUE
+WV,Greenbrier,,TRUE
+WV,Hampshire,,TRUE
+WV,Hancock,,TRUE
+WV,Hardy,,TRUE
+WV,Harrison,,TRUE
+WV,Jackson,,TRUE
+WV,Jefferson,,TRUE
+WV,Kanawha,,TRUE
+WV,Lewis,,TRUE
+WV,Lincoln,,TRUE
+WV,Logan,,TRUE
+WV,McDowell,,TRUE
+WV,Marion,,TRUE
+WV,Marshall,,TRUE
+WV,Mason,,TRUE
+WV,Mercer,,TRUE
+WV,Mineral,,TRUE
+WV,Mingo,,TRUE
+WV,Monongalia,,TRUE
+WV,Monroe,,TRUE
+WV,Morgan,,TRUE
+WV,Nicholas,,TRUE
+WV,Ohio,,TRUE
+WV,Pendleton,,TRUE
+WV,Pleasants,,TRUE
+WV,Pocahontas,,TRUE
+WV,Preston,,TRUE
+WV,Putnam,,TRUE
+WV,Raleigh,,TRUE
+WV,Randolph,,TRUE
+WV,Ritchie,,TRUE
+WV,Roane,,TRUE
+WV,Summers,,TRUE
+WV,Taylor,,TRUE
+WV,Tucker,,TRUE
+WV,Tyler,,TRUE
+WV,Upshur,,TRUE
+WV,Wayne,,TRUE
+WV,Webster,,TRUE
+WV,Wetzel,,TRUE
+WV,Wirt,,TRUE
+WV,Wood,,TRUE
+WV,Wyoming,,TRUE
+WI,Adams,,TRUE
+WI,Ashland,,TRUE
+WI,Barron,,TRUE
+WI,Bayfield,,TRUE
+WI,Brown,,TRUE
+WI,Buffalo,,TRUE
+WI,Burnett,,TRUE
+WI,Calumet,,TRUE
+WI,Chippewa,,TRUE
+WI,Clark,,TRUE
+WI,Columbia,,TRUE
+WI,Crawford,,TRUE
+WI,Dane,,TRUE
+WI,Dodge,,TRUE
+WI,Door,,TRUE
+WI,Douglas,,TRUE
+WI,Dunn,,TRUE
+WI,Eau Claire,,TRUE
+WI,Florence,,TRUE
+WI,Fond du Lac,,TRUE
+WI,Forest,,TRUE
+WI,Grant,,TRUE
+WI,Green,,TRUE
+WI,Green Lake,,TRUE
+WI,Iowa,,TRUE
+WI,Iron,,TRUE
+WI,Jackson,,TRUE
+WI,Jefferson,,TRUE
+WI,Juneau,,TRUE
+WI,Kenosha,,TRUE
+WI,Kewaunee,,TRUE
+WI,La Crosse,,TRUE
+WI,Lafayette,,TRUE
+WI,Langlade,,TRUE
+WI,Lincoln,,TRUE
+WI,Manitowoc,,TRUE
+WI,Marathon,,TRUE
+WI,Marinette,,TRUE
+WI,Marquette,,TRUE
+WI,Menominee,,TRUE
+WI,Milwaukee,,TRUE
+WI,Monroe,,TRUE
+WI,Oconto,,TRUE
+WI,Oneida,,TRUE
+WI,Outagamie,,TRUE
+WI,Ozaukee,,TRUE
+WI,Pepin,,TRUE
+WI,Pierce,,TRUE
+WI,Polk,,TRUE
+WI,Portage,,TRUE
+WI,Price,,TRUE
+WI,Racine,,TRUE
+WI,Richland,,TRUE
+WI,Rock,,TRUE
+WI,Rusk,,TRUE
+WI,St. Croix,,TRUE
+WI,Sauk,,TRUE
+WI,Sawyer,,TRUE
+WI,Shawano,,TRUE
+WI,Sheboygan,,TRUE
+WI,Taylor,,TRUE
+WI,Trempealeau,,TRUE
+WI,Vernon,,TRUE
+WI,Vilas,,TRUE
+WI,Walworth,,TRUE
+WI,Washburn,,TRUE
+WI,Washington,,TRUE
+WI,Waukesha,,TRUE
+WI,Waupaca,,TRUE
+WI,Waushara,,TRUE
+WI,Winnebago,,TRUE
+WI,Wood,,TRUE
+WY,Albany,,TRUE
+WY,Big Horn,,TRUE
+WY,Campbell,,TRUE
+WY,Carbon,,TRUE
+WY,Converse,,TRUE
+WY,Crook,,TRUE
+WY,Fremont,,TRUE
+WY,Goshen,,TRUE
+WY,Hot Springs,,TRUE
+WY,Johnson,,TRUE
+WY,Laramie,,TRUE
+WY,Lincoln,,TRUE
+WY,Natrona,,TRUE
+WY,Niobrara,,TRUE
+WY,Park,,TRUE
+WY,Platte,,TRUE
+WY,Sheridan,,TRUE
+WY,Sublette,,TRUE
+WY,Sweetwater,,TRUE
+WY,Teton,,TRUE
+WY,Uinta,,TRUE
+WY,Washakie,,TRUE
+WY,Weston,,TRUE

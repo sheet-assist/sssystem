@@ -1,0 +1,222 @@
+{% extends "base.html" %}
+
+{% block title %}Auction Scraper{% endblock %}
+
+{% block content %}
+
+<div class="container py-4">
+    <div class="row justify-content-center">
+        <div class="col-md-7">
+
+            <div class="card shadow-sm">
+                <div class="card-header fw-bold">
+                    Auction Scraper & Data Sync
+                </div>
+
+                <div class="card-body">
+                    <form id="scraperForm">
+                        {% csrf_token %}
+
+                        <!-- STATE -->
+                        <div class="mb-3">
+                            <label class="form-label">State</label>
+                            <select id="stateSelect" name="state" class="form-select" required>
+                                <option value="">-- Select State --</option>
+                                {% for state in states %}
+                                    <option value="{{ state.id }}">
+                                        {{ state.name }} ({{ state.code }})
+                                    </option>
+                                {% endfor %}
+                            </select>
+                        </div>
+
+                        <!-- COUNTY -->
+                        <div class="mb-3">
+                            <label class="form-label">County</label>
+                            <select id="countySelect" name="county"
+                                    class="form-select"
+                                    required disabled>
+                                <option value="">-- Select County --</option>
+                            </select>
+                        </div>
+
+                        <!-- DATE RANGE -->
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Start Date</label>
+                                <input type="date"
+                                       name="start_date"
+                                       class="form-control"
+                                       required>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">End Date</label>
+                                <input type="date"
+                                       name="end_date"
+                                       class="form-control"
+                                       required>
+                            </div>
+                        </div>
+
+                        <!-- ACTION BUTTONS -->
+                        <div class="d-grid gap-2">
+
+                            <button type="submit"
+                                    class="btn btn-success"
+                                    id="runBtn">
+                                ▶ Run Scraper
+                            </button>
+
+                            <button type="button"
+                                    class="btn btn-outline-primary"
+                                    id="syncBtn">
+                                🔄 Sync Data
+                            </button>
+
+                            <button type="button"
+                                    class="btn btn-outline-secondary"
+                                    id="downloadBtn"
+                                    disabled>
+                                ⬇ Download CSV
+                            </button>
+
+                        </div>
+                    </form>
+
+                    <!-- STATUS BOX -->
+                    <div id="statusBox"
+                         class="alert mt-4 d-none">
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block extra_js %}
+
+<script>
+
+const stateSelect = document.getElementById("stateSelect");
+const countySelect = document.getElementById("countySelect");
+const runBtn = document.getElementById("runBtn");
+const syncBtn = document.getElementById("syncBtn");
+const downloadBtn = document.getElementById("downloadBtn");
+const statusBox = document.getElementById("statusBox");
+const csrf = document.querySelector('[name=csrfmiddlewaretoken]').value;
+
+
+/* ================= LOAD COUNTIES ================= */
+stateSelect.addEventListener("change", () => {
+
+    fetch(`/ajax/counties_url/?state_id=${stateSelect.value}`)
+        .then(r => r.json())
+        .then(data => {
+
+            countySelect.innerHTML =
+                '<option value="">-- Select County --</option>';
+
+            data.forEach(c => {
+                countySelect.innerHTML +=
+                    `<option value="${c.id}">${c.name}</option>`;
+            });
+
+            countySelect.disabled = false;
+        });
+
+});
+
+
+/* ================= RUN SCRAPER ================= */
+document.getElementById("scraperForm")
+.addEventListener("submit", e => {
+
+    e.preventDefault();
+
+    statusBox.className = "alert alert-info";
+    statusBox.textContent = "⏳ Scraper started...";
+    statusBox.classList.remove("d-none");
+
+    runBtn.disabled = true;
+    syncBtn.disabled = true;
+
+    fetch("{% url 'start_miami_scraper' %}", {
+        method: "POST",
+        body: new FormData(e.target)
+    })
+    .then(r => r.json())
+    .then(() => {
+
+        statusBox.className = "alert alert-success";
+        statusBox.textContent =
+            "✅ Scraper completed. Click Sync Data to import.";
+
+    })
+    .catch(() => {
+
+        statusBox.className = "alert alert-danger";
+        statusBox.textContent = "Scraper failed";
+
+    })
+    .finally(() => {
+
+        runBtn.disabled = false;
+        syncBtn.disabled = false;
+
+    });
+
+});
+
+
+/* ================= SYNC CSV ================= */
+syncBtn.addEventListener("click", () => {
+
+    statusBox.className = "alert alert-info";
+    statusBox.textContent = "🔄 Importing CSV...";
+    statusBox.classList.remove("d-none");
+
+    fetch("{% url 'sync_miami_csv' %}", {
+        method: "POST",
+        headers: { "X-CSRFToken": csrf }
+    })
+    .then(r => r.json())
+    .then(data => {
+
+        if (data.status === "completed") {
+
+            statusBox.className = "alert alert-success";
+            statusBox.textContent = "✅ Import completed";
+
+            downloadBtn.disabled = false;
+
+        } else {
+            throw new Error();
+        }
+
+    })
+    .catch(() => {
+
+        statusBox.className = "alert alert-danger";
+        statusBox.textContent = "Import failed";
+
+    });
+
+});
+
+
+/* ================= DOWNLOAD CSV ================= */
+downloadBtn.addEventListener("click", () => {
+
+    window.location.href =
+        "{% url 'download_miami_csv' %}";
+
+});
+
+</script>
+
+{% endblock %}

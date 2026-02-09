@@ -1,0 +1,126 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<style>
+    /* ================= DASHBOARD BASE ================= */
+    .dashboard-title {
+        font-weight: 700;
+        color: #2b2b2b;
+    }
+
+    /* ================= DASHBOARD CARD ================= */
+    .dashboard-card {
+        border: none;
+        border-radius: 16px;
+        padding: 30px;
+        height: 100%;
+        background: #ffffff;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 22px rgba(0,0,0,0.08);
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Accent strip */
+    .dashboard-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 6px;
+        width: 100%;
+    }
+
+    .card-prospect::before {
+        background: linear-gradient(90deg, #2b7cd3, #6a2c91);
+    }
+
+    .card-cases::before {
+        background: linear-gradient(90deg, #00b894, #55efc4);
+    }
+
+    .dashboard-card h4 {
+        font-weight: 700;
+        margin-bottom: 8px;
+        color: #2b2b2b;
+    }
+
+    .dashboard-card p {
+        color: #6c757d;
+        margin-bottom: 22px;
+    }
+
+    /* 🔥 CARD HOVER */
+    .dashboard-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 18px 36px rgba(0,0,0,0.18);
+    }
+
+    /* ================= BUTTON ================= */
+    .dashboard-btn {
+        background: transparent;
+        border: 2px solid;
+        font-weight: 600;
+        padding: 10px 26px;
+        border-radius: 30px;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.25s ease;
+    }
+
+    .btn-prospect {
+        color: #2b7cd3;
+        border-color: #2b7cd3;
+    }
+
+    .btn-prospect:hover {
+        background: #2b7cd3;
+        color: #ffffff;
+        box-shadow: 0 6px 16px rgba(43,124,211,0.4);
+        transform: translateY(-2px);
+    }
+
+    .btn-cases {
+        color: #00b894;
+        border-color: #00b894;
+    }
+
+    .btn-cases:hover {
+        background: #00b894;
+        color: #ffffff;
+        box-shadow: 0 6px 16px rgba(0,184,148,0.4);
+        transform: translateY(-2px);
+    }
+</style>
+
+<div class="container mt-5">
+    <h2 class="dashboard-title mb-4">Dashboard</h2>
+
+    <div class="row g-4">
+
+        <!-- PROSPECTS -->
+        <div class="col-md-6">
+            <div class="dashboard-card card-prospect">
+                <h4>Prospects</h4>
+                <p>Manage and view prospect auction records.</p>
+                <a href="{% url 'miami_auction_list' %}" class="dashboard-btn btn-prospect">
+                    Go to Prospects
+                </a>
+            </div>
+        </div>
+
+        <!-- CASES -->
+        <div class="col-md-6">
+            <div class="dashboard-card card-cases">
+                <h4>Cases</h4>
+                <p>Track and manage foreclosure cases.</p>
+                <a href="#" class="dashboard-btn btn-cases">
+                    Go to Cases
+                </a>
+            </div>
+        </div>
+
+    </div>
+</div>
+{% endblock %}
